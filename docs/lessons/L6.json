@@ -1,0 +1,113 @@
+{
+  "id": "L6",
+  "title": "Bernds Anhang-Lawine",
+  "character": "bernd",
+  "intro": {
+    "speaker": "bernd",
+    "lines": [
+      "Dr. Bernd Anhängsel, Vorstand. Ich schicke alles als Anhang. Bewährt seit 1994!",
+      "Gestern habe ich das Sommerfest-Protokoll an alle geschickt. Und alle haben es verbessert zurückgeschickt.",
+      "Jetzt habe ich: Protokoll_final.docx, Protokoll_final_NEU.docx und Protokoll_final_NEU_v3_wirklichfinal.docx.",
+      "Welches stimmt denn nun?! Hilf mir mal."
+    ]
+  },
+  "outro": "Schicken macht Kopien. Ablegen an einem gemeinsamen Ort heißt: eine Datei, alle schauen drauf.",
+  "exercises": [
+    {
+      "type": "fall",
+      "speaker": "ordi",
+      "prompt": "Was ist hier schiefgelaufen? Tippe auf das Bild mit dem Fehler.",
+      "panels": [
+        { "speaker": "bernd", "icon": "attachment", "text": "Ich schick das Protokoll mal als Anhang an alle vier." },
+        { "speaker": "hedwig", "text": "Ich hab den Termin korrigiert und zurückgeschickt." },
+        { "speaker": "kevin", "text": "Ich hab die Getränke ergänzt. Schick ich zurück!" },
+        { "speaker": "bernd", "icon": "copy", "text": "Jetzt hab ich vier Versionen. Welche ist die richtige?!" }
+      ],
+      "answer": 0,
+      "cheer": "ordi",
+      "explainRight": "Jeder Anhang ist eine Kopie. Vier Kopien, vier Bearbeitungen, vier Versionen.",
+      "explain": "Es ging schon in Bild 1 schief: Jeder Anhang ist eine Kopie. Hedwig und Kevin haben nur gemacht, was man mit Kopien eben macht."
+    },
+    {
+      "type": "sort",
+      "speaker": "ordi",
+      "prompt": "Entsteht eine Kopie, oder schauen alle auf dieselbe Datei?",
+      "bins": [
+        { "id": "copy", "label": "Kopie entsteht", "icon": "copy" },
+        { "id": "same", "label": "Alle sehen dieselbe Datei", "icon": "portal" }
+      ],
+      "cards": [
+        { "text": "Datei als Mail-Anhang schicken", "bin": "copy" },
+        { "text": "Datei in der Chat-App verschicken", "bin": "copy" },
+        { "text": "Datei auf einen USB-Stick ziehen", "bin": "copy" },
+        { "text": "Link auf die Datei im Portal schicken", "bin": "same" },
+        { "text": "Datei im Portal hochladen und dort bearbeiten", "bin": "same" }
+      ],
+      "explain": "Alles, was die Datei selbst auf die Reise schickt, macht eine Kopie: Mail-Anhang, Chat-App, USB-Stick. Ein Link zeigt nur auf die eine Datei im Portal."
+    },
+    {
+      "type": "wf",
+      "speaker": "bernd",
+      "statement": "Wenn ich die Datei nochmal schicke, haben alle automatisch die neue.",
+      "answer": false,
+      "cheer": "ordi",
+      "praise": "Stimmt nicht, richtig erkannt!",
+      "explainRight": "Die neue Mail ist nur eine weitere Kopie. Die alten liegen weiter herum.",
+      "explain": "Leider nein. Die neue Mail ist eine weitere Kopie. Die alten liegen weiter bei allen herum, und manche arbeiten fröhlich in der alten weiter."
+    },
+    {
+      "type": "mc",
+      "speaker": "ordi",
+      "prompt": "Bernd will, dass alle am selben Protokoll arbeiten. Was schickst Du ihm stattdessen?",
+      "options": [
+        "Einen Link auf die Datei im Portal",
+        "Die Datei nochmal, diesmal mit „WIRKLICH_FINAL“ im Namen",
+        "Einen Ausdruck per Fax",
+        "Ein Foto vom Bildschirm"
+      ],
+      "answer": 0,
+      "cheer": "bernd",
+      "praise": "Ein Link! Bernd hebt anerkennend die Tasse.",
+      "explain": "Ein Link zeigt auf die eine Datei im Portal. Alles andere macht nur neue Kopien, auch der Name „WIRKLICH_FINAL“."
+    },
+    {
+      "type": "luecke",
+      "speaker": "ordi",
+      "text": "Schicken macht ___. Ablegen an einem gemeinsamen Ort heißt: eine Datei, alle schauen drauf.",
+      "words": ["Kopien", "Konfetti", "Kekse", "Kopfweh"],
+      "answer": "Kopien",
+      "praise": "Kopien! (Und manchmal auch Kopfweh.)",
+      "explain": "Schicken macht Kopien. Kopfweh kommt dann meistens hinterher."
+    },
+    {
+      "type": "mc",
+      "speaker": "hedwig",
+      "prompt": "Ich habe das Protokoll im Portal geöffnet und den Termin korrigiert. Was sieht Kevin, wenn er es danach öffnet?",
+      "options": [
+        "Die korrigierte Fassung. Es ist ja dieselbe Datei.",
+        "Seine alte Fassung von gestern.",
+        "Gar nichts. Hedwig hat die Datei jetzt.",
+        "Eine Kopie mit dem Namen „Hedwig_NEU“."
+      ],
+      "answer": 0,
+      "explain": "Im Portal gibt es die Datei nur einmal. Wer sie öffnet, sieht den aktuellen Stand, also auch Hedwigs Korrektur."
+    },
+    {
+      "type": "chat",
+      "prompt": "Bernd schreibt Dir. Was antwortest Du?",
+      "messages": [
+        { "from": "bernd", "text": "Ich hab das Protokoll nochmal überarbeitet. Soll ich's Dir als Anhang schicken? 📎" }
+      ],
+      "options": [
+        "Leg es lieber im Portal in den Sommerfest-Ordner und schick mir den Link.",
+        "Klar, schick! Und am besten gleich an alle anderen auch.",
+        "Druck's aus und wirf's in meinen Briefkasten.",
+        "Schick's mir als Foto, dann tippe ich es ab."
+      ],
+      "answer": 0,
+      "cheer": "bernd",
+      "praise": "Bernd ist bekehrt. Fast.",
+      "explain": "Am besten liegt das Protokoll einmal im Portal, und alle bekommen nur den Link. Dann gibt es keine fünf Versionen."
+    }
+  ]
+}

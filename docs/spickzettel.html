@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Spickzettel: Hintereingang</title>
+  <link rel="stylesheet" href="css/app.css">
+  <style>
+    body { background: #fff; }
+    .card { max-width: 420px; margin: 1.5rem auto; border: 3px dashed #2d2a32; border-radius: 18px; padding: 1.2rem 1.4rem; background: #fdf6e9; }
+    .card h1 { margin: 0 0 .2rem; font-size: 1.4rem; }
+    .card p { margin: .3rem 0; line-height: 1.4; }
+    .row { display: flex; align-items: center; gap: .8rem; margin: .8rem 0; }
+    .row .icon { width: 56px; height: 56px; flex: 0 0 56px; }
+    .paul { width: 70px; float: right; margin-left: .5rem; }
+    .steps { margin: .6rem 0 0; padding-left: 1.2rem; }
+    .print { display: block; margin: 0 auto; max-width: 420px; }
+    @media print { .print { display: none; } .card { margin: 0 auto; } }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="paul" id="paul"></div>
+    <h1>Portal klemmt? Hintereingang!</h1>
+    <p>Hausregel von Pförtner Paul. Für alles andere bleibt Ecosia (der Baum) Dein Haupteingang.</p>
+    <div class="row"><span id="waves"></span><p><b>Am Laptop:</b> die blau-grünen Wellen öffnen.</p></div>
+    <div class="row"><span id="compass"></span><p><b>Am iPhone:</b> den blauen Kompass öffnen.</p></div>
+    <ol class="steps">
+      <li>Hintereingang öffnen</li>
+      <li>Portal-Adresse aus dem Lesezeichen oder der Notiz einfügen</li>
+      <li>Anmelden wie immer</li>
+    </ol>
+    <p style="margin-top:.8rem"><b>Portal-Adresse:</b> ______________________________</p>
+  </div>
+  <button type="button" class="btn primary print" onclick="window.print()">Drucken</button>
+  <script type="module">
+    import { ICONS } from './js/scenes.js';
+    import { charSVG } from './js/characters.js';
+    document.getElementById('waves').innerHTML = ICONS.waves();
+    document.getElementById('compass').innerHTML = ICONS.compass();
+    document.getElementById('paul').innerHTML = charSVG('paul');
+  </script>
+</body>
+</html>

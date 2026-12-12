@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#f6b93b"/>
+  <circle cx="256" cy="256" r="200" fill="#fdf6e9" opacity=".35"/>
+  <g transform="translate(106 70) scale(2.5)">
+    <rect x="20" y="16" width="80" height="112" rx="9" fill="#2f5aa8"/>
+    <rect x="26" y="20" width="70" height="104" rx="4" fill="#fffaf0"/>
+    <rect x="20" y="16" width="74" height="112" rx="9" fill="#4a86e8" stroke="#2f5aa8" stroke-width="2"/>
+    <rect x="38" y="28" width="38" height="20" rx="3" fill="#fffaf0"/>
+    <text x="57" y="43" text-anchor="middle" font-size="12" font-weight="800" fill="#2f5aa8" font-family="Arial, sans-serif">VFO</text>
+    <circle cx="45" cy="70" r="9" fill="#fff" stroke="#2d2a32" stroke-width="2"/><circle cx="46" cy="71" r="4.5" fill="#2d2a32"/>
+    <circle cx="70" cy="70" r="9" fill="#fff" stroke="#2d2a32" stroke-width="2"/><circle cx="71" cy="71" r="4.5" fill="#2d2a32"/>
+    <path d="M49 86 Q57 96 65 86" fill="none" stroke="#2d2a32" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="57" cy="110" r="7" fill="#2f5aa8"/><circle cx="57" cy="110" r="3.5" fill="#fffaf0"/>
+  </g>
+</svg>
