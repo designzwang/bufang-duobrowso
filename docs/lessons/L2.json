@@ -1,0 +1,111 @@
+{
+  "id": "L2",
+  "title": "Die Tür klemmt? Hintereingang!",
+  "character": "paul",
+  "intro": {
+    "speaker": "paul",
+    "lines": [
+      "Manchmal klemmt die Tür. Das Portal lädt nicht, ein Knopf tut nichts, der Kalender bleibt weiß.",
+      "Kein Grund zur Panik. Und kein Technik-Kurs nötig! Beim VFO gibt's dafür eine Hausregel.",
+      "Klemmt das Portal, nimm den Hintereingang: am Laptop die blau-grünen Wellen, am iPhone den blauen Kompass.",
+      "Für alles andere bleibt Ecosia Dein Haupteingang. Versprochen."
+    ]
+  },
+  "outro": "Hausregel sitzt: Portal klemmt? Wellen am Laptop, Kompass am iPhone, Adresse rein, fertig.",
+  "exercises": [
+    {
+      "type": "bild",
+      "speaker": "paul",
+      "prompt": "Am Laptop klemmt das Portal. Welches Symbol ist der Hintereingang?",
+      "options": [
+        { "icon": "waves", "label": "Blau-grüne Wellen" },
+        { "icon": "compass", "label": "Blauer Kompass" },
+        { "icon": "tree", "label": "Baum" },
+        { "icon": "calculator", "label": "Taschenrechner" }
+      ],
+      "answer": 0,
+      "explain": "Am Laptop sind die blau-grünen Wellen der Hintereingang. Der Kompass ist der Hintereingang am iPhone, der Baum ist der Haupteingang."
+    },
+    {
+      "type": "bild",
+      "speaker": "paul",
+      "prompt": "Und am iPhone? Welches Symbol ist dort der Hintereingang?",
+      "options": [
+        { "icon": "compass", "label": "Blauer Kompass" },
+        { "icon": "waves", "label": "Blau-grüne Wellen" },
+        { "icon": "tree", "label": "Baum" },
+        { "icon": "camera", "label": "Kamera" }
+      ],
+      "answer": 0,
+      "explain": "Am iPhone ist der blaue Kompass der Hintereingang. Die Wellen gibt's nur am Laptop."
+    },
+    {
+      "type": "sim",
+      "speaker": "paul",
+      "prompt": "Hier ist Deine Taskleiste am Laptop. Zeig mir den Hintereingang!",
+      "scene": "laptop-taskbar",
+      "answer": "waves",
+      "explain": "Die blau-grünen Wellen sind der Hintereingang. Der Baum ist der Haupteingang, der bleibt für alles andere."
+    },
+    {
+      "type": "order",
+      "speaker": "ordi",
+      "prompt": "Das Portal klemmt. Was machst Du, und in welcher Reihenfolge?",
+      "items": [
+        "Hintereingang öffnen: Wellen am Laptop, Kompass am iPhone",
+        "Portal-Adresse aus dem Lesezeichen oder der Notiz einfügen",
+        "Anmelden wie immer",
+        "Weiterarbeiten. Für alles andere bleibt Ecosia."
+      ],
+      "explain": "Erst die Tür (Hintereingang), dann die Adresse, dann anmelden. Danach geht's normal weiter."
+    },
+    {
+      "type": "fall",
+      "speaker": "paul",
+      "prompt": "Kevin hat ein Problem mit dem Portal. Tippe auf das Bild, wo es schiefläuft.",
+      "panels": [
+        { "speaker": "kevin", "text": "Im Portal tut der Speichern-Knopf nichts." },
+        { "speaker": "kevin", "icon": "portal", "text": "Ich lösch einfach alles und installier's neu!" },
+        { "speaker": "kevin", "text": "Dritter Versuch. Geht immer noch nicht. 😩" },
+        { "speaker": "paul", "icon": "waves", "text": "Psst, Kevin! Hintereingang?" }
+      ],
+      "answer": 1,
+      "explain": "Bild 2: Löschen und neu installieren hilft hier nicht. Der Hintereingang hätte gereicht: Wellen öffnen, Portal-Adresse rein, anmelden."
+    },
+    {
+      "type": "chat",
+      "prompt": "Chantal schreibt Dir. Was antwortest Du?",
+      "messages": [
+        { "from": "chantal", "text": "Bei mir lädt der Kalender im Portal nicht!! 😩" },
+        { "from": "chantal", "text": "Hab schon dreimal auf Neu laden gedrückt." }
+      ],
+      "options": [
+        "Nimm den Hintereingang: Wellen-Symbol öffnen, Portal-Adresse rein, anmelden.",
+        "Kauf Dir am besten einen neuen Laptop.",
+        "Drück noch zehnmal, irgendwann klappt's.",
+        "Schreib's in den Gruppenchat, irgendwer liest es schon."
+      ],
+      "answer": 0,
+      "cheer": "chantal",
+      "praise": "Hintereingang! Chantal ist begeistert.",
+      "explain": "Die Hausregel hilft: Wellen-Symbol öffnen, Portal-Adresse einfügen, anmelden. Kein neuer Laptop nötig."
+    },
+    {
+      "type": "wf",
+      "speaker": "bernd",
+      "statement": "Wer den Hintereingang benutzt, muss Ecosia löschen.",
+      "answer": false,
+      "cheer": "paul",
+      "praise": "Stimmt nicht! Ecosia bleibt.",
+      "explain": "Ecosia bleibt Dein Haupteingang für alles andere. Der Hintereingang ist nur fürs Portal, wenn's klemmt."
+    },
+    {
+      "type": "sim",
+      "speaker": "paul",
+      "prompt": "Jetzt am iPhone: Tippe auf den Hintereingang.",
+      "scene": "iphone-home",
+      "answer": "compass",
+      "explain": "Am iPhone ist der blaue Kompass der Hintereingang. Er wohnt meistens unten im Dock."
+    }
+  ]
+}

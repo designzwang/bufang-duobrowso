@@ -1,0 +1,100 @@
+{
+  "id": "L1",
+  "title": "Pförtner Paul öffnet Türen",
+  "character": "paul",
+  "intro": {
+    "speaker": "paul",
+    "lines": [
+      "Guten Tag! Paul mein Name, Pförtner beim VFO. Willkommen im Verein!",
+      "Ich bin sozusagen das Fenster zum Internet. Bei Dir heißt mein Fenster „Ecosia“: das Programm mit dem grünen Baum.",
+      "Durch das Fenster schaust Du auf Webseiten. Auf Auskunftsschalter wie DuckDuckGo. Und auf das Portal vom Verein.",
+      "Klingt komisch? Ist es auch ein bisschen. Schauen wir mal zusammen raus!"
+    ]
+  },
+  "outro": "Du weißt jetzt: Ecosia mit dem Baum ist das Fenster. Die Auskunft wohnt dahinter. Und das Portal auch.",
+  "exercises": [
+    {
+      "type": "mc",
+      "speaker": "ordi",
+      "prompt": "Paul ist das Fenster, durch das Du ins Internet schaust. Wie heißt so ein Fenster-Programm?",
+      "options": ["Browser", "Brausepulver", "Bowlingbahn", "Briefkasten"],
+      "answer": 0,
+      "cheer": "paul",
+      "praise": "Browser! Das Fenster heißt Browser.",
+      "explain": "Das Fenster-Programm heißt Browser. Bei Dir ist das Ecosia mit dem Baum. Brausepulver kribbelt nur."
+    },
+    {
+      "type": "sim",
+      "speaker": "paul",
+      "prompt": "Hier ist Dein Laptop. Tippe auf das Fenster selbst, also den Rahmen. Nicht auf die Auskunft!",
+      "scene": "laptop-browser",
+      "hots": ["frame", "page"],
+      "answer": "frame",
+      "explain": "Der Rahmen oben mit Reitern und Adresszeile ist das Fenster (Ecosia). Die große Fläche darunter ist die Webseite, hier die Auskunft DuckDuckGo."
+    },
+    {
+      "type": "wf",
+      "speaker": "bernd",
+      "statement": "DuckDuckGo ist mein Browser. Hab ich mir extra eingerichtet!",
+      "answer": false,
+      "cheer": "paul",
+      "praise": "Stimmt nicht, genau!",
+      "explainRight": "DuckDuckGo ist ein Auskunftsschalter. Bernd besucht ihn durch sein Fenster.",
+      "explain": "DuckDuckGo ist ein Auskunftsschalter (eine Suchmaschine). Den besucht Bernd durch sein Fenster. Das Fenster selbst, also der Browser, ist bei ihm Ecosia."
+    },
+    {
+      "type": "bild",
+      "speaker": "paul",
+      "prompt": "Welches Symbol öffnet an Deinem Laptop das Fenster zum Internet?",
+      "options": [
+        { "icon": "tree", "label": "Baum" },
+        { "icon": "calculator", "label": "Taschenrechner" },
+        { "icon": "folder", "label": "Ordner" },
+        { "icon": "mail", "label": "Briefumschlag" }
+      ],
+      "answer": 0,
+      "explain": "Der Baum ist Ecosia, Dein Fenster. Der Ordner zeigt Dateien auf dem Laptop, der Umschlag ist das Mail-Programm."
+    },
+    {
+      "type": "sim",
+      "speaker": "paul",
+      "prompt": "Du willst direkt zum Portal, ohne zu fragen. Tippe auf die Stelle, wo die Adresse hingehört.",
+      "scene": "laptop-browser",
+      "hots": ["address", "pagesearch"],
+      "answer": "address",
+      "explain": "Die Adresszeile gehört zum Fenster, ganz oben. Das Suchfeld in der Mitte gehört zur Auskunft: Die sucht erst, statt Dich direkt hinzubringen."
+    },
+    {
+      "type": "sim",
+      "speaker": "paul",
+      "prompt": "Und am iPhone in Ecosia? Tippe wieder auf die Adresszeile.",
+      "scene": "iphone-browser",
+      "sceneOptions": { "addressbar": "top" },
+      "hots": ["address", "pagesearch"],
+      "answer": "address",
+      "explain": "Auch am iPhone hat das Fenster eine eigene Adresszeile. Das Suchfeld mitten auf der Seite ist wieder die Auskunft."
+    },
+    {
+      "type": "luecke",
+      "speaker": "ordi",
+      "text": "Die Adresse vom Portal tippe ich in die ___, nicht in das Suchfeld.",
+      "words": ["Adresszeile", "Suppenschüssel", "Auskunft", "Steuererklärung"],
+      "answer": "Adresszeile",
+      "explain": "In die Adresszeile! Dann bringt Dich Paul direkt hin. Im Suchfeld fragt die Auskunft erst mal herum."
+    },
+    {
+      "type": "mc",
+      "speaker": "paul",
+      "prompt": "Am Laptop und am iPhone heißt irgendwie alles „Ecosia“. Was stimmt?",
+      "options": [
+        "Das Programm mit dem Baum ist das Fenster. Die Ecosia-Suche ist eine Auskunft, die man darin besucht.",
+        "Ecosia ist ein kleiner Baum, der im Laptop wohnt und Fragen beantwortet.",
+        "Ecosia ist das Portal vom Verein.",
+        "Ecosia, DuckDuckGo und das Portal sind alles dasselbe."
+      ],
+      "answer": 0,
+      "praise": "Genau! Gleicher Name für Fenster und Auskunft. Verwirrend, aber jetzt durchschaut.",
+      "explain": "Gleicher Name, zwei Dinge: Das Programm mit dem Baum ist Dein Fenster. Die Ecosia-Suche ist eine Auskunft dahinter. Paul findet das auch verwirrend."
+    }
+  ]
+}
