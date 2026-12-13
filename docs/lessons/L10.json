@@ -1,0 +1,180 @@
+{
+  "id": "L10",
+  "title": "Chantal sucht ihre Nachricht",
+  "character": "chantal",
+  "intro": {
+    "speaker": "chantal",
+    "lines": [
+      "Huhu! Chantal, Mitglieder-Betreuung. Ich schreib alles in den Gruppenchat. Wirklich alles! 💬",
+      "Letzte Woche hab ich dort das Protokoll gepostet. Jetzt find ich's nicht mehr. Da sind 600 Nachrichten drüber. Hauptsächlich Kuchenfotos.",
+      "Ordi sagt, es gibt drei Orte: den Gruppenchat für schnelle Sachen, Kanäle oder Foren für Themen, und die Ablage für Dateien.",
+      "Hilfst Du mir sortieren? Bloop-bloop!"
+    ]
+  },
+  "outro": "Gruppenchat für Schnelles, Kanal oder Forum für Themen zum Wiederfinden, Ablage für Dateien. Dann muss keiner mehr suchen wie Chantal.",
+  "exercises": [
+    {
+      "type": "sort",
+      "speaker": "chantal",
+      "prompt": "Wo gehört was hin?",
+      "bins": [
+        {
+          "id": "chat",
+          "label": "Gruppenchat: schnell und flüchtig",
+          "icon": "chatapp"
+        },
+        {
+          "id": "forum",
+          "label": "Kanal oder Forum: Thema zum Wiederfinden",
+          "icon": "forum"
+        },
+        {
+          "id": "ablage",
+          "label": "Ablage: Dateien",
+          "icon": "folder"
+        }
+      ],
+      "cards": [
+        {
+          "text": "Bin 5 Minuten später, Stau!",
+          "bin": "chat"
+        },
+        {
+          "text": "Wer bringt morgen Klappstühle mit?",
+          "bin": "chat"
+        },
+        {
+          "text": "Welcher Getränke-Lieferant? (läuft seit Wochen)",
+          "bin": "forum"
+        },
+        {
+          "text": "Ideen fürs Kinderprogramm sammeln",
+          "bin": "forum"
+        },
+        {
+          "text": "Protokoll der Vorstandssitzung",
+          "bin": "ablage"
+        },
+        {
+          "text": "Lageplan vom Festgelände als PDF",
+          "bin": "ablage"
+        }
+      ],
+      "explain": "Schnelle Kurz-Infos in den Gruppenchat. Längere Themen, die man später wiederfinden will, in einen Kanal oder ins Forum. Dateien in die Ablage."
+    },
+    {
+      "type": "chat",
+      "prompt": "Chantal schreibt in den Gruppenchat. Was antwortest Du?",
+      "messages": [
+        {
+          "from": "chantal",
+          "text": "Hat jemand das Protokoll von letzter Woche? Ich hab's hier gepostet, aber ich find's nicht mehr 🙈"
+        },
+        {
+          "from": "kevin",
+          "text": "📸📸📸 (14 Fotos vom Mittagessen)"
+        }
+      ],
+      "options": [
+        "Schau in der Ablage im Ordner „Protokolle“. Und leg's ab jetzt am besten gleich dort ab.",
+        "Scroll einfach 600 Nachrichten hoch, irgendwo ist es.",
+        "Schreib's nochmal ab, aus dem Gedächtnis.",
+        "Poste es halt nochmal, dann ist es wieder unten."
+      ],
+      "answer": 0,
+      "cheer": "chantal",
+      "praise": "Gefunden! Chantal schickt 12 Herzchen.",
+      "explain": "Dateien wie Protokolle gehören in die Ablage. Im Chat rutschen sie unter Kevins Mittagessen weg."
+    },
+    {
+      "type": "mc",
+      "speaker": "ordi",
+      "prompt": "Wo diskutiert Ihr über drei Wochen den Getränke-Lieferanten?",
+      "options": [
+        "In einem eigenen Kanal oder Forums-Thema „Getränke“.",
+        "Im Gruppenchat, zwischen den Kuchenfotos.",
+        "Per Anhang an Bernd.",
+        "Auf Bierdeckeln."
+      ],
+      "answer": 0,
+      "cheer": "chantal",
+      "explain": "Ein eigener Kanal oder ein Forums-Thema hält alles zu den Getränken zusammen. So findet man es auch in drei Wochen noch."
+    },
+    {
+      "type": "wf",
+      "speaker": "chantal",
+      "statement": "Eine Datei im Chat ist dasselbe wie eine Datei in der Ablage.",
+      "answer": false,
+      "cheer": "ordi",
+      "praise": "Stimmt nicht! Gut erkannt.",
+      "explainRight": "Im Chat ist es eine Kopie, die nach oben wegrutscht. In der Ablage liegt sie sortiert an einem festen Ort.",
+      "explain": "Im Chat ist die Datei eine Kopie, die im Verlauf nach oben wegrutscht. In der Ablage liegt sie an einem festen Ort, und alle arbeiten an derselben."
+    },
+    {
+      "type": "bild",
+      "speaker": "chantal",
+      "prompt": "Welches Symbol passt zu: „Hier finde ich das Thema in drei Wochen noch wieder“?",
+      "options": [
+        {
+          "icon": "forum",
+          "label": "Kanal oder Forum"
+        },
+        {
+          "icon": "chatapp",
+          "label": "Gruppenchat"
+        },
+        {
+          "icon": "calculator",
+          "label": "Rechner"
+        },
+        {
+          "icon": "bell",
+          "label": "Glocke"
+        }
+      ],
+      "answer": 0,
+      "explain": "Im Kanal oder Forum hat jedes Thema seinen eigenen Platz. Im Gruppenchat ist alles ein langer Strom."
+    },
+    {
+      "type": "fall",
+      "speaker": "ordi",
+      "prompt": "Treffpunkt fürs Aufbauen. Wo geht's schief?",
+      "panels": [
+        {
+          "speaker": "chantal",
+          "icon": "chatapp",
+          "text": "Wichtig: Aufbau ist um 13 Uhr am Tor 2! (im Gruppenchat)"
+        },
+        {
+          "speaker": "kevin",
+          "text": "Hier noch 14 Fotos von meinem Mittagessen 🍝"
+        },
+        {
+          "speaker": "hedwig",
+          "text": "Ich steh am Tor 1. Wo seid Ihr alle?"
+        },
+        {
+          "speaker": "chantal",
+          "text": "Aber ich hab's doch in den Chat geschrieben!"
+        }
+      ],
+      "answer": 0,
+      "cheer": "chantal",
+      "explain": "Bild 1: Wichtiges gehört dahin, wo man es wiederfindet, zum Beispiel in einen Kanal oder in den Einsatzplan. Im Gruppenchat rutscht es unter Kevins Nudeln weg."
+    },
+    {
+      "type": "luecke",
+      "speaker": "ordi",
+      "text": "Schnell mal was fragen: ___. Thema zum Wiederfinden: Kanal oder Forum. Dateien: Ablage.",
+      "words": [
+        "Gruppenchat",
+        "Rauchzeichen",
+        "Ablage",
+        "Kühlschrank"
+      ],
+      "answer": "Gruppenchat",
+      "praise": "Gruppenchat! Chantal ist erleichtert.",
+      "explain": "Für schnelle Fragen ist der Gruppenchat genau richtig. Nur Wichtiges sollte nicht allein dort stehen."
+    }
+  ]
+}

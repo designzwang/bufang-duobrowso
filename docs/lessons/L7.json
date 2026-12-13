@@ -1,0 +1,154 @@
+{
+  "id": "L7",
+  "title": "Brösel stapft los",
+  "character": "broesel",
+  "intro": {
+    "speaker": "broesel",
+    "lines": [
+      "Hallöchen! Brösel, Vereins-Briefträger. Ja, ich bin ein Dino. Nein, ich beiße nicht. Höchstens Briefmarken.",
+      "Wenn Du am Handy auf „Teilen“ tippst, komme ich angestapft. Ich packe die Datei in meine Tasche und trage sie, wohin Du willst.",
+      "Aber Achtung: Ich trage immer eine KOPIE. Das Original bleibt bei Dir.",
+      "Das ist Weiterleiten. Es gibt noch ein ganz anderes „Teilen“, aber das erzählt Dir Rita selbst. Fffump!"
+    ]
+  },
+  "outro": "Teilen am Handy heißt meistens: Brösel trägt eine Kopie weiter. Das Original bleibt bei Dir.",
+  "exercises": [
+    {
+      "type": "sim",
+      "speaker": "broesel",
+      "prompt": "Du willst das Foto vom Festzelt weitergeben. Tippe auf meine Klingel, also das Teilen-Symbol.",
+      "scene": "iphone-photo",
+      "hots": [
+        "share",
+        "fav",
+        "info",
+        "trash",
+        "edit"
+      ],
+      "answer": "share",
+      "explain": "Das Kästchen mit dem Pfeil nach oben ist am iPhone das Teilen-Symbol. Da komme ich angestapft."
+    },
+    {
+      "type": "bild",
+      "speaker": "kevin",
+      "prompt": "Ich hab ein Android-Handy. Welches Symbol ist dort meistens das Teilen?",
+      "options": [
+        {
+          "icon": "sharedots",
+          "label": "Drei verbundene Punkte"
+        },
+        {
+          "icon": "search",
+          "label": "Lupe"
+        },
+        {
+          "icon": "bell",
+          "label": "Glocke"
+        },
+        {
+          "icon": "calculator",
+          "label": "Rechner"
+        }
+      ],
+      "answer": 0,
+      "cheer": "broesel",
+      "explain": "Bei Android sind es meist drei verbundene Punkte. Am iPhone ist es das Kästchen mit dem Pfeil. Beides ruft Brösel."
+    },
+    {
+      "type": "sim",
+      "speaker": "hedwig",
+      "prompt": "Brösel steht bereit. Ich möchte das Foto für mein Hängeregister ausdrucken. Wohin soll er es tragen?",
+      "scene": "iphone-sharesheet",
+      "hots": [
+        "person",
+        "mail",
+        "chat",
+        "portal",
+        "more",
+        "copy",
+        "files",
+        "print"
+      ],
+      "answer": "print",
+      "explain": "„Drucken“ steht unten in der Liste. Oben wären Personen und Apps, an die Brösel eine Kopie tragen würde."
+    },
+    {
+      "type": "mc",
+      "speaker": "ordi",
+      "prompt": "Du teilst ein PDF über das Teilen-Menü in den Vereins-Chat. Was ist passiert?",
+      "options": [
+        "Brösel hat eine Kopie in den Chat getragen. Das Original liegt weiter bei Dir.",
+        "Alle im Chat bearbeiten jetzt Dein Original.",
+        "Das PDF ist von Deinem Handy verschwunden.",
+        "Brösel hat es aufgefressen."
+      ],
+      "answer": 0,
+      "cheer": "broesel",
+      "praise": "Kopie! Brösel nickt stolz.",
+      "explain": "Das Teilen-Menü macht eine Kopie und trägt sie hin. Ändert jemand im Chat etwas, ändert er nur seine Kopie."
+    },
+    {
+      "type": "zuord",
+      "speaker": "broesel",
+      "prompt": "Wo ich überall hinstapfe! Was kommt jeweils an?",
+      "pairs": [
+        {
+          "left": "Mail",
+          "leftIcon": "mail",
+          "right": "Eine Kopie im Postfach der Empfänger"
+        },
+        {
+          "left": "Chat",
+          "leftIcon": "chatapp",
+          "right": "Eine Kopie im Gesprächsverlauf"
+        },
+        {
+          "left": "Portal",
+          "leftIcon": "portal",
+          "right": "Eine Kopie im Portal-Ordner, ab da gemeinsam genutzt"
+        },
+        {
+          "left": "Drucker",
+          "leftIcon": "printer",
+          "right": "Ein Blatt Papier"
+        }
+      ],
+      "explain": "Überall kommt eine Kopie an. Nur im Portal wird sie danach zur gemeinsamen Datei, auf die alle schauen. Beim Drucker eben auf Papier."
+    },
+    {
+      "type": "order",
+      "speaker": "ordi",
+      "prompt": "Das Foto soll in den Sommerfest-Ordner im Portal. In welcher Reihenfolge?",
+      "items": [
+        "Portal öffnen, in App oder Browser",
+        "Den Ordner „Sommerfest“ öffnen",
+        "Auf „Hochladen“ tippen",
+        "Das Foto aus „Fotos“ auswählen und warten, bis es oben ist"
+      ],
+      "explain": "Erst ins Portal, dann in den richtigen Ordner, dann hochladen und das Foto auswählen. Ab dann liegt es dort für alle."
+    },
+    {
+      "type": "wf",
+      "speaker": "broesel",
+      "statement": "Wenn ich etwas über das Teilen-Menü verschicke, arbeiten danach alle am selben Original.",
+      "answer": false,
+      "cheer": "broesel",
+      "praise": "Stimmt nicht! Ich trage nur Kopien.",
+      "explain": "Ich trage nur Kopien. Jede Person bekommt ihre eigene. Für ein gemeinsames Original brauchst Du einen gemeinsamen Ort, zum Beispiel das Portal."
+    },
+    {
+      "type": "luecke",
+      "speaker": "broesel",
+      "text": "Teilen am Handy heißt meistens: Brösel trägt eine ___ weiter.",
+      "words": [
+        "Kopie",
+        "Torte",
+        "Schlüssel",
+        "Beschwerde"
+      ],
+      "answer": "Kopie",
+      "praise": "Kopie! Fffump-fump-fump!",
+      "explain": "Eine Kopie. Den Schlüssel bringt Rita, das ist die andere Art von Teilen."
+    }
+  ]
+}

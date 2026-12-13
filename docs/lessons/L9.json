@@ -1,0 +1,142 @@
+{
+  "id": "L9",
+  "title": "Alle an einem Dokument",
+  "character": "ordi",
+  "intro": {
+    "speaker": "ordi",
+    "lines": [
+      "Jetzt kommt mein Lieblingsteil! Der Ablaufplan fürs Sommerfest liegt im Orga-Raum im Portal.",
+      "Und alle schreiben gleichzeitig darin. Bunte Striche zeigen, wer gerade wo tippt. Wie Gummibänder, nur digital.",
+      "Notizen am Rand heißen Kommentare. Und wenn jemand Mist baut, holen wir einfach einen alten Stand zurück.",
+      "Gell, Bernd? Keine Mail nötig. Flapp!"
+    ]
+  },
+  "outro": "Ein Dokument im gemeinsamen Raum: alle schreiben gleichzeitig, Kommentare an den Rand, alte Stände über den Verlauf. Keine Mail nötig.",
+  "exercises": [
+    {
+      "type": "sim",
+      "speaker": "ordi",
+      "prompt": "Siehst Du die bunten Striche? Tippe auf den, wo Günther gerade schreibt.",
+      "scene": "portal-doc",
+      "hots": [
+        "cursor",
+        "comment",
+        "history",
+        "share",
+        "download"
+      ],
+      "answer": "cursor",
+      "explain": "Der orange Strich mit „Günther“ zeigt, wo er gerade tippt. Jede Person hat ihre eigene Farbe."
+    },
+    {
+      "type": "bild",
+      "speaker": "kevin",
+      "prompt": "Du willst mich fragen, ob 18 Uhr fürs Grillen reicht, ohne meinen Text zu ändern. Was nimmst Du?",
+      "options": [
+        {
+          "icon": "comment",
+          "label": "Kommentar"
+        },
+        {
+          "icon": "history",
+          "label": "Verlauf"
+        },
+        {
+          "icon": "download",
+          "label": "Herunterladen"
+        },
+        {
+          "icon": "pencil",
+          "label": "Einfach drüberschreiben"
+        }
+      ],
+      "answer": 0,
+      "cheer": "ordi",
+      "explain": "Ein Kommentar ist wie ein Klebezettel am Rand. Der Text bleibt, wie er ist, und Kevin kann antworten."
+    },
+    {
+      "type": "sim",
+      "speaker": "bernd",
+      "prompt": "Ups. Ich hab aus Versehen die halbe Seite gelöscht. Wo holst Du den alten Stand zurück?",
+      "scene": "portal-doc",
+      "hots": [
+        "cursor",
+        "comment",
+        "history",
+        "share",
+        "download"
+      ],
+      "answer": "history",
+      "explain": "Der Verlauf (Uhr mit Pfeil) merkt sich frühere Stände. Daraus holst Du die Fassung von vor Bernds Missgeschick zurück."
+    },
+    {
+      "type": "luecke",
+      "speaker": "ordi",
+      "text": "Wenn Bernd etwas kaputt macht, hole ich über den ___ einen alten Stand zurück.",
+      "words": [
+        "Versionsverlauf",
+        "Hintereingang",
+        "Kuchenteller",
+        "Papierkorb vom Nachbarn"
+      ],
+      "answer": "Versionsverlauf",
+      "explain": "Über den Versionsverlauf. Der Hintereingang ist für klemmende Portale, der Kuchenteller für Hedwigs Bienenstich."
+    },
+    {
+      "type": "order",
+      "speaker": "ordi",
+      "prompt": "Hedwig soll beim Ablaufplan mitschreiben. In welcher Reihenfolge?",
+      "items": [
+        "Die Datei im Portal hochladen",
+        "Den Orga-Raum als Ablageort wählen",
+        "Hedwig mit „Darf bearbeiten“ einladen",
+        "Den Link in den Chat posten"
+      ],
+      "explain": "Erst muss die Datei im Portal liegen, im richtigen Raum. Dann bekommt Hedwig den Bearbeiten-Schlüssel. Den Link posten ist der letzte Schritt."
+    },
+    {
+      "type": "mc",
+      "speaker": "hedwig",
+      "prompt": "Kevin und ich schreiben gleichzeitig im Ablaufplan. Was passiert?",
+      "options": [
+        "Wir sehen uns gegenseitig tippen, alles landet in derselben Datei.",
+        "Wer zuerst da war, darf schreiben. Die andere wartet.",
+        "Es entstehen zwei Dateien: Ablaufplan_Kevin und Ablaufplan_Hedwig.",
+        "Das Dokument explodiert."
+      ],
+      "answer": 0,
+      "praise": "Richtig. Und keiner muss warten. Bonk!",
+      "explain": "In einem gemeinsamen Dokument können mehrere gleichzeitig schreiben. Alles landet in derselben Datei, ohne Kopien."
+    },
+    {
+      "type": "wf",
+      "speaker": "bernd",
+      "statement": "Wenn ich den Ablaufplan herunterlade und auf meinem Laptop ändere, sehen die anderen das sofort.",
+      "answer": false,
+      "cheer": "ordi",
+      "praise": "Stimmt nicht! Herunterladen macht eine Kopie.",
+      "explainRight": "Herunterladen legt eine Kopie auf Bernds Laptop. Die anderen sehen nur, was im Portal geändert wird.",
+      "explain": "Herunterladen legt eine Kopie auf Bernds Laptop. Änderungen daran sieht niemand. Besser direkt im Portal bearbeiten."
+    },
+    {
+      "type": "chat",
+      "prompt": "Bernd schreibt Dir. Was antwortest Du?",
+      "messages": [
+        {
+          "from": "bernd",
+          "text": "Ich hab im Ablaufplan die Begrüßung verlängert. Soll ich Euch die Datei nochmal schicken? 📎"
+        }
+      ],
+      "options": [
+        "Nicht nötig! Wir sehen Deine Änderung schon, es ist ja dieselbe Datei.",
+        "Ja bitte, und am besten auch ausgedruckt.",
+        "Schick sie als Foto, dann ist sie kleiner.",
+        "Schick sie an alle, aber mit „NEU“ im Namen."
+      ],
+      "answer": 0,
+      "cheer": "bernd",
+      "praise": "Bernd stellt die Tasse ab. Er ist beeindruckt.",
+      "explain": "Das Dokument liegt einmal im Portal. Bernds Änderung ist schon für alle sichtbar. Schicken würde nur Kopien machen."
+    }
+  ]
+}

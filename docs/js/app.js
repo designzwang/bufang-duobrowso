@@ -235,7 +235,7 @@ async function runLesson(id) {
   }
 
   function ensemble() {
-    const crew = ['ordi', 'paul', 'broesel', 'chantal', 'kevin', 'bernd', 'hedwig'];
+    const crew = ['ordi', 'paul', 'broesel', 'chantal', 'kevin', 'bernd', 'hedwig', 'rita', 'guenther'];
     const el = document.createElement('div');
     el.className = 'ensemble';
     el.innerHTML = `<p>3 richtig in Folge!</p><div class="crew">${crew.map((c, i) => `<span style="--d:${i * 70}ms">${charSVG(c, 'cheer')}</span>`).join('')}</div>`;
@@ -266,6 +266,31 @@ async function runLesson(id) {
     setTimeout(() => cheer(stage.querySelector('.cert-ordi svg')), 300);
     sound.play('fanfare');
     setTimeout(() => sound.play('flapp'), 700);
+    if (lesson.finale) setTimeout(finale, 1200);
+  }
+
+  // Abschluss-Feuerwerk: die ganze Truppe hüpft, Brösel spuckt Herzflammen
+  function finale() {
+    const crew = Object.keys(CHARACTERS);
+    const colors = ['#e85d4a', '#f6b93b', '#3aa57a', '#6c4a8c', '#3a7ca5', '#c2416b'];
+    const sparks = [];
+    for (let b = 0; b < 5; b++) {
+      const x = 15 + Math.random() * 70, y = 12 + Math.random() * 35;
+      for (let k = 0; k < 14; k++) {
+        const a = (k / 14) * Math.PI * 2, r = 60 + Math.random() * 40;
+        sparks.push(`<i class="spark" style="--x:${x}%;--y:${y}%;--dx:${Math.cos(a) * r}px;--dy:${Math.sin(a) * r}px;--c:${colors[(b + k) % colors.length]};--d:${b * 380}ms"></i>`);
+      }
+    }
+    const el = document.createElement('div');
+    document.querySelectorAll('.ensemble').forEach((x) => x.remove());
+    el.className = 'finale';
+    el.innerHTML = `${sparks.join('')}<div class="finale-title">Das Sommerfest steigt! 🎉</div>
+      <div class="crew-big">${crew.map((c, i) => `<span style="--d:${i * 60}ms">${charSVG(c, 'cheer')}</span>`).join('')}</div>`;
+    document.body.appendChild(el);
+    sound.play('ensemble');
+    setTimeout(() => sound.play('fump'), 900);
+    setTimeout(() => sound.play('fanfare'), 1800);
+    setTimeout(() => el.remove(), 4800);
   }
 
   intro();

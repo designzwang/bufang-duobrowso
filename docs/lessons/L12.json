@@ -1,0 +1,229 @@
+{
+  "id": "L12",
+  "title": "Das Sommerfest",
+  "character": "broesel",
+  "finale": true,
+  "intro": {
+    "speaker": "broesel",
+    "lines": [
+      "Fffump! Heute ist Sommerfest! Lampions, Kuchen, Grill. Und alle haben noch ein klitzekleines Problem.",
+      "Paul, Kevin, Hedwig, Bernd, Rita, Chantal und Günther stehen schon Schlange.",
+      "Du kennst jetzt alle Tricks. Hilfst Du ihnen?",
+      "Wenn alles klappt, gibt's ein Feuerwerk. Mit Herzflammen. Versprochen!"
+    ]
+  },
+  "outro": "Sommerfest gerettet! Fenster, Hintereingang, Speicherorte, Wolke, Brösels Kopien, Ritas Schlüssel, Chat und Board: Du weißt jetzt, wo was hingehört.",
+  "exercises": [
+    {
+      "type": "chat",
+      "prompt": "Pförtner Paul schreibt Dir. Was antwortest Du?",
+      "messages": [
+        {
+          "from": "paul",
+          "text": "Der Einsatzplan im Portal bleibt bei mir ganz weiß. Am Laptop. Was nun?"
+        }
+      ],
+      "options": [
+        "Hintereingang! Die blau-grünen Wellen öffnen, Portal-Adresse rein, anmelden.",
+        "Laptop zuklappen und hoffen.",
+        "Ecosia löschen und Kuchen essen.",
+        "Den Bildschirm putzen, vielleicht ist er nur staubig."
+      ],
+      "answer": 0,
+      "cheer": "paul",
+      "praise": "Ding-dong! Paul ist drin.",
+      "explain": "Portal klemmt? Hausregel: Am Laptop die blau-grünen Wellen, am iPhone der blaue Kompass. Adresse rein, anmelden."
+    },
+    {
+      "type": "mc",
+      "speaker": "kevin",
+      "prompt": "In der Handy-App finde ich die Festfotos-Galerie nicht. Was jetzt?",
+      "options": [
+        "Am Laptop das Portal im Browser öffnen. Da kann es oft mehr.",
+        "Die App fünfmal neu installieren.",
+        "Ein neues Handy kaufen.",
+        "Auf die Wolken am Himmel schauen."
+      ],
+      "answer": 0,
+      "praise": "Genau! Pffft, macht der Sitzsack.",
+      "explain": "Die App kann oft weniger als das Portal im Browser. Am Laptop nachschauen ist der erste Schritt."
+    },
+    {
+      "type": "bild",
+      "speaker": "hedwig",
+      "prompt": "Die Kuchenliste liegt nur auf meinem Laptop. Wo wäre sie besser, damit alle rankommen?",
+      "options": [
+        {
+          "icon": "portal",
+          "label": "Im Portal, im Orga-Raum"
+        },
+        {
+          "icon": "laptop",
+          "label": "Weiter auf Hedwigs Laptop"
+        },
+        {
+          "icon": "usb",
+          "label": "Auf einem USB-Stick"
+        },
+        {
+          "icon": "printer",
+          "label": "Ausgedruckt im Hängeregister"
+        }
+      ],
+      "answer": 0,
+      "cheer": "hedwig",
+      "explain": "Im Orga-Raum im Portal kommen alle ran, die es brauchen. Auf dem Laptop oder Stick kommt sonst keiner dran."
+    },
+    {
+      "type": "sim",
+      "speaker": "kevin",
+      "prompt": "Bei einer Datei in meinem Wolken-Ordner klemmt's. Welche ist es?",
+      "scene": "laptop-files",
+      "sceneOptions": {
+        "files": [
+          [
+            "Sponsoren.xlsx",
+            "cloudok",
+            "ok"
+          ],
+          [
+            "Ablaufplan.docx",
+            "clouderr",
+            "err"
+          ],
+          [
+            "Festfotos.zip",
+            "cloudsync",
+            "sync"
+          ]
+        ]
+      },
+      "hots": [
+        "ok",
+        "err",
+        "sync"
+      ],
+      "answer": "err",
+      "explain": "Das rote Ausrufezeichen beim Ablaufplan zeigt ein Problem mit der Wolke. Häkchen heißt alles gut, Pfeile heißt: läuft gerade."
+    },
+    {
+      "type": "wf",
+      "speaker": "bernd",
+      "statement": "Ich schick das Festprogramm als Anhang an alle. Dann sind alle auf dem neuesten Stand, auch nächste Woche noch!",
+      "answer": false,
+      "cheer": "bernd",
+      "praise": "Stimmt nicht! Bernd seufzt und lächelt.",
+      "explain": "Jeder Anhang ist eine Kopie. Ändert sich das Programm, haben alle den alten Stand. Besser: im Portal ablegen und den Link schicken."
+    },
+    {
+      "type": "zuord",
+      "speaker": "rita",
+      "prompt": "Zwei Arten von Teilen, zwei Arten von Räumen. Was gehört zusammen?",
+      "pairs": [
+        {
+          "left": "Brösels Teilen (Handy-Menü)",
+          "leftIcon": "share",
+          "right": "Eine Kopie wird weitergetragen"
+        },
+        {
+          "left": "Ritas Teilen (im Portal)",
+          "leftIcon": "key",
+          "right": "Jemand bekommt einen Schlüssel zum Raum"
+        },
+        {
+          "left": "Team-Raum",
+          "leftIcon": "team",
+          "right": "Nur das Orga-Team kommt rein"
+        },
+        {
+          "left": "Jeder mit Link",
+          "leftIcon": "link",
+          "right": "Wer den Link kennt, kommt rein, auch Fremde"
+        }
+      ],
+      "explain": "Brösel trägt Kopien, Rita verteilt Schlüssel. Und der Raum bestimmt, wer reinkommt: im Team-Raum nur das Team, bei „Jeder mit Link“ alle mit dem Link."
+    },
+    {
+      "type": "sort",
+      "speaker": "chantal",
+      "prompt": "Nach dem Fest: Wohin damit?",
+      "bins": [
+        {
+          "id": "chat",
+          "label": "Gruppenchat: schnell und flüchtig",
+          "icon": "chatapp"
+        },
+        {
+          "id": "forum",
+          "label": "Kanal oder Forum: Thema zum Wiederfinden",
+          "icon": "forum"
+        },
+        {
+          "id": "ablage",
+          "label": "Ablage: Dateien",
+          "icon": "folder"
+        }
+      ],
+      "cards": [
+        {
+          "text": "Wo seid Ihr? Ich steh am Bierwagen!",
+          "bin": "chat"
+        },
+        {
+          "text": "Was machen wir nächstes Jahr besser?",
+          "bin": "forum"
+        },
+        {
+          "text": "Die Abrechnung als Tabelle",
+          "bin": "ablage"
+        },
+        {
+          "text": "Die 300 Festfotos",
+          "bin": "ablage"
+        }
+      ],
+      "explain": "Kurz und schnell in den Chat. Die Rückschau, die man nächstes Jahr wieder braucht, in Kanal oder Forum. Tabelle und Fotos in die Ablage."
+    },
+    {
+      "type": "sim",
+      "speaker": "guenther",
+      "prompt": "„Abbau? Mach ich!“ Mach eine echte Aufgabe draus. Wo trägst Du Günther ein?",
+      "scene": "portal-board",
+      "hots": [
+        "title",
+        "assignee",
+        "due",
+        "save"
+      ],
+      "answer": "assignee",
+      "explain": "Bei „Zuständig“ kommt Günther rein. Dann steht sein Name dran, und keiner muss im Chat suchen."
+    },
+    {
+      "type": "order",
+      "speaker": "ordi",
+      "prompt": "Das Festprotokoll soll gemeinsam entstehen. In welcher Reihenfolge?",
+      "items": [
+        "Das Protokoll im Orga-Raum des Portals anlegen",
+        "Rita und Bernd mit „Darf bearbeiten“ einladen",
+        "Den Link in den Chat posten, statt die Datei zu schicken",
+        "Alle schreiben gleichzeitig ins selbe Dokument"
+      ],
+      "explain": "Erst den gemeinsamen Ort, dann die Schlüssel, dann den Link. Danach schreiben alle in dieselbe Datei."
+    },
+    {
+      "type": "mc",
+      "speaker": "ordi",
+      "prompt": "Letzte Frage, dann geht's Feuerwerk los: Was ist der Unterschied zwischen Schicken und gemeinsam Ablegen?",
+      "options": [
+        "Schicken macht Kopien. Ablegen heißt: eine Datei, alle schauen drauf.",
+        "Schicken ist schneller, Ablegen ist lauter.",
+        "Gar keiner, beides heißt irgendwie Teilen.",
+        "Ablegen geht nur dienstags."
+      ],
+      "answer": 0,
+      "cheer": "broesel",
+      "praise": "Fffump-fump-fump! Das Fest kann steigen!",
+      "explain": "Schicken macht Kopien, jede Person hat ihre eigene. Ablegen an einem gemeinsamen Ort heißt: eine Datei, alle schauen drauf."
+    }
+  ]
+}

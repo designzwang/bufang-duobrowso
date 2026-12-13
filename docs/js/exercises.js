@@ -1,4 +1,4 @@
-// Die zehn Übungsformate. Jedes Format zeichnet sich in ein Element und liefert check().
+// Die zehn Übungsformate (mc, bild, wf, luecke, order, sort, sim, chat, fall, zuord). Jedes Format zeichnet sich in ein Element und liefert check().
 // check() gibt { ok, solution } zurück; solution beschreibt die richtige Lösung in Worten.
 
 import { icon, scene } from './scenes.js';
@@ -233,6 +233,59 @@ const TYPES = {
       check() { const ok = c.get().ok; c.mark((it) => it.ok); return { ok, solution: `Bild ${ex.answer + 1}` }; },
     };
   },
+  // Zuordnen: links antippen, dann rechts den Partner. Paare bekommen dieselbe Farbe und Nummer.
+  zuord(ex, el, onReady) {
+    const lefts = ex.pairs.map((p, i) => ({ t: p.left, icon: p.leftIcon, i }));
+    const rights = shuffle(ex.pairs.map((p, i) => ({ t: p.right, icon: p.rightIcon, i })));
+    const link = {}; // linker Index -> rechter Index
+    let active = null;
+    const cell = (it, side) => `<button type="button" class="chip block zu-item" data-side="${side}" data-i="${it.i}">
+      ${it.icon ? `<span class="zu-ico">${icon(it.icon)}</span>` : ''}<span class="zu-t">${esc(it.t)}</span><span class="zu-tag"></span></button>`;
+    el.insertAdjacentHTML('beforeend', `
+      <p class="mini-hint">Tippe links etwas an, dann rechts das Passende. Nochmal tippen löst das Paar.</p>
+      <div class="zuord">
+        <div class="zu-col">${lefts.map((it) => cell(it, 'l')).join('')}</div>
+        <div class="zu-col">${rights.map((it) => cell(it, 'r')).join('')}</div>
+      </div>`);
+    const L = (i) => el.querySelector(`.zu-item[data-side="l"][data-i="${i}"]`);
+    const R = (i) => el.querySelector(`.zu-item[data-side="r"][data-i="${i}"]`);
+    const sync = () => {
+      el.querySelectorAll('.zu-item').forEach((b) => { b.className = 'chip block zu-item'; b.querySelector('.zu-tag').textContent = ''; });
+      Object.entries(link).forEach(([l, r], n) => {
+        const nr = lefts.findIndex((x) => x.i === +l);
+        [L(l), R(r)].forEach((b) => { b.classList.add('paired', `pc${nr % 6}`); b.querySelector('.zu-tag').textContent = nr + 1; });
+      });
+      if (active !== null) L(active).classList.add('active');
+      onReady(Object.keys(link).length === ex.pairs.length);
+    };
+    el.querySelectorAll('.zu-item').forEach((b) => b.addEventListener('click', () => {
+      if (el.querySelector('.zuord').classList.contains('locked')) return;
+      const i = +b.dataset.i;
+      if (b.dataset.side === 'l') {
+        if (i in link) { delete link[i]; active = null; } else active = active === i ? null : i;
+      } else {
+        const owner = Object.keys(link).find((l) => link[l] === i);
+        if (owner !== undefined) delete link[owner];
+        else if (active !== null) { link[active] = i; active = null; }
+        else { b.classList.add('nudge'); setTimeout(() => b.classList.remove('nudge'), 400); return; }
+      }
+      play('tap');
+      sync();
+    }));
+    return {
+      check() {
+        let ok = true;
+        el.querySelector('.zuord').classList.add('locked');
+        Object.entries(link).forEach(([l, r]) => {
+          const good = +l === r;
+          ok = ok && good;
+          [L(l), R(r)].forEach((b) => b.classList.add(good ? 'right' : 'wrong'));
+        });
+        el.querySelectorAll('.zu-item').forEach((b) => (b.disabled = true));
+        return { ok, solution: ex.pairs.map((p) => `${p.left} → ${p.right}`).join('\n') };
+      },
+    };
+  },
 };
 
 export function renderExercise(ex, el, onReady) {
@@ -248,7 +301,7 @@ export function renderExercise(ex, el, onReady) {
 export const FORMAT_LABEL = {
   mc: 'Was stimmt?', bild: 'Tippe aufs richtige Bild', wf: 'Stimmt das?', luecke: 'Füll die Lücke',
   order: 'Bring es in die richtige Reihenfolge', sort: 'Sortier die Kärtchen', sim: 'Tippe auf die richtige Stelle',
-  chat: 'Was antwortest Du?', fall: 'Was ist hier schiefgelaufen?',
+  chat: 'Was antwortest Du?', fall: 'Was ist hier schiefgelaufen?', zuord: 'Was gehört zusammen?',
 };
 
 export { esc };

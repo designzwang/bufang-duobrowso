@@ -1,0 +1,173 @@
+{
+  "id": "L3",
+  "title": "App oder Webseite?",
+  "character": "kevin",
+  "intro": {
+    "speaker": "kevin",
+    "lines": [
+      "Yo! Kevin-Leander Wolke, Praktikant. Ich hab auf meinem Handy 87 Apps. Und ich weiß bei keiner, was sie macht.",
+      "Manche Programme sind installiert: Die holt man sich einmal aufs Gerät, dann haben sie ein eigenes Symbol. Das ist eine App.",
+      "Andere laufen einfach im Browser, also hinter Pauls Fenster. Da tippt man nur die Adresse ein. Das ist eine Web-App.",
+      "Und das Portal? Gibt's als beides! Sieht dann unterschiedlich aus und kann unterschiedlich viel. Verwirrend, oder? Eben."
+    ]
+  },
+  "outro": "App = installiert, mit eigenem Symbol. Web-App = läuft im Browser, mit Adresszeile. Fehlt in der App ein Knopf, schau am Laptop im Browser.",
+  "exercises": [
+    {
+      "type": "mc",
+      "speaker": "ordi",
+      "prompt": "Woran erkennst Du am ehesten, dass ein Programm im Browser läuft?",
+      "options": [
+        "Oben ist eine Adresszeile, und drumherum ist Pauls Fenster (bei Dir Ecosia).",
+        "Es riecht nach frischem Toast.",
+        "Es hat ein besonders hübsches Symbol.",
+        "Es läuft nur, wenn Kevin in der Nähe ist."
+      ],
+      "answer": 0,
+      "cheer": "paul",
+      "praise": "Genau! Adresszeile heißt: Du bist im Browser.",
+      "explain": "Eine Web-App läuft im Browser. Darum siehst Du oben die Adresszeile und den Rahmen vom Fenster. Eine installierte App hat keine Adresszeile."
+    },
+    {
+      "type": "sort",
+      "speaker": "kevin",
+      "prompt": "Installiert oder im Browser? Hilf mir mal beim Aufräumen.",
+      "bins": [
+        {
+          "id": "app",
+          "label": "Installierte App",
+          "icon": "appstore"
+        },
+        {
+          "id": "web",
+          "label": "Läuft im Browser",
+          "icon": "globe"
+        }
+      ],
+      "cards": [
+        {
+          "text": "Taschenrechner am Laptop",
+          "bin": "app"
+        },
+        {
+          "text": "Kamera am iPhone",
+          "bin": "app"
+        },
+        {
+          "text": "VFO-App, einmal aufs iPhone geladen",
+          "bin": "app"
+        },
+        {
+          "text": "Portal-Adresse in Ecosia eingetippt",
+          "bin": "web"
+        },
+        {
+          "text": "DuckDuckGo-Suche",
+          "bin": "web"
+        }
+      ],
+      "explain": "Installiert ist, was ein eigenes Symbol auf dem Gerät hat: Rechner, Kamera, VFO-App. Im Browser läuft, wofür Du eine Adresse eintippst: Portal-Adresse, DuckDuckGo."
+    },
+    {
+      "type": "sim",
+      "speaker": "kevin",
+      "prompt": "Das ist mein iPhone. Tippe auf die installierte Portal-App!",
+      "scene": "iphone-home",
+      "answer": "portal",
+      "explain": "Das lila Häuschen mit „VFO“ ist die installierte Portal-App. Der Baum ist Ecosia, also der Browser. Darin könnte man das Portal auch öffnen, dann aber als Web-App."
+    },
+    {
+      "type": "sim",
+      "speaker": "paul",
+      "prompt": "Hier ist das Portal im Browser am iPhone. Tippe auf das, was verrät: Das ist der Browser, keine App.",
+      "scene": "iphone-browser",
+      "sceneOptions": {
+        "page": "portal",
+        "url": "portal.vfo-ev.example"
+      },
+      "hots": [
+        "address",
+        "page"
+      ],
+      "answer": "address",
+      "explain": "Die Adresszeile verrät es: Die gehört zu meinem Fenster, also zum Browser. Die Portal-Seite darunter sieht in App und Browser ziemlich ähnlich aus."
+    },
+    {
+      "type": "zuord",
+      "speaker": "ordi",
+      "prompt": "Dreimal Portal, dreimal anders. Was gehört zusammen?",
+      "pairs": [
+        {
+          "left": "Portal-App am iPhone",
+          "leftIcon": "portal",
+          "right": "Eigenes Symbol, keine Adresszeile, manches fehlt"
+        },
+        {
+          "left": "Portal im Browser am Laptop",
+          "leftIcon": "laptop",
+          "right": "Großer Bildschirm, alle Knöpfe, Adresszeile oben"
+        },
+        {
+          "left": "Portal im Browser am iPhone",
+          "leftIcon": "phone",
+          "right": "Adresszeile in Ecosia, alles etwas gequetscht"
+        }
+      ],
+      "explain": "Die App hat ihr eigenes Symbol, aber oft nicht alle Knöpfe. Im Browser siehst Du immer die Adresszeile. Am Laptop ist meist alles da."
+    },
+    {
+      "type": "fall",
+      "speaker": "ordi",
+      "prompt": "Bernd sucht einen Knopf. Wo geht's schief?",
+      "panels": [
+        {
+          "speaker": "bernd",
+          "icon": "portal",
+          "text": "In der VFO-App am Handy finde ich „Einsatzplan drucken“ nicht."
+        },
+        {
+          "speaker": "bernd",
+          "icon": "phone",
+          "text": "Skandal! Ich ruf den Computer-Notdienst. 189 Euro Anfahrt."
+        },
+        {
+          "speaker": "paul",
+          "icon": "laptop",
+          "text": "Am Laptop im Browser war der Knopf die ganze Zeit da."
+        },
+        {
+          "speaker": "bernd",
+          "text": "Und ich hab den Notdienst schon bezahlt …"
+        }
+      ],
+      "answer": 1,
+      "cheer": "bernd",
+      "explainRight": "Apps können oft weniger als die Browser-Version. Erst am Laptop nachschauen, dann Notdienst. (Meistens braucht man ihn dann nicht.)",
+      "explain": "Bild 2: Bevor Bernd Geld ausgibt, hätte er am Laptop im Browser schauen sollen. Die Handy-App hat oft nicht alle Knöpfe."
+    },
+    {
+      "type": "mc",
+      "speaker": "kevin",
+      "prompt": "In der Handy-App fehlt ein Knopf. Was tust Du?",
+      "options": [
+        "Am Laptop das Portal im Browser öffnen und dort schauen.",
+        "Die App dreimal löschen und neu installieren.",
+        "Das Handy kräftig schütteln.",
+        "Kevin fragen. Der weiß es aber auch nicht."
+      ],
+      "answer": 0,
+      "praise": "Laptop, Browser, Knopf gefunden. So einfach!",
+      "explain": "Im Browser am Laptop kann das Portal meistens am meisten. Neu installieren bringt keine neuen Knöpfe."
+    },
+    {
+      "type": "wf",
+      "speaker": "kevin",
+      "statement": "Portal-App und Portal im Browser sind zwei verschiedene Vereine mit verschiedenen Daten.",
+      "answer": false,
+      "cheer": "ordi",
+      "praise": "Stimmt nicht! Zwei Türen, ein Haus.",
+      "explainRight": "Beide zeigen dieselben Daten. Was Du in der App änderst, siehst Du auch im Browser.",
+      "explain": "Zwei Türen, ein Haus: App und Browser zeigen dieselben Daten aus dem Portal. Nur das Aussehen und die Knöpfe sind anders."
+    }
+  ]
+}
