@@ -29,30 +29,19 @@
       "explain": "Das Kästchen mit dem Pfeil nach oben ist am iPhone das Teilen-Symbol. Da komme ich angestapft."
     },
     {
-      "type": "bild",
+      "type": "mc",
       "speaker": "kevin",
-      "prompt": "Ich hab ein Android-Handy. Welches Symbol ist dort meistens das Teilen?",
+      "prompt": "Das Foto soll ins Portal. Taucht das Portal in Brösels Teilen-Menü auf?",
       "options": [
-        {
-          "icon": "sharedots",
-          "label": "Drei verbundene Punkte"
-        },
-        {
-          "icon": "search",
-          "label": "Lupe"
-        },
-        {
-          "icon": "bell",
-          "label": "Glocke"
-        },
-        {
-          "icon": "calculator",
-          "label": "Rechner"
-        }
+        "Nein. Das Portal ist eine Webseite. Ich öffne das Portal und lade das Foto dort hoch.",
+        "Ja, ganz oben, mit Krönchen.",
+        "Nur sonntags.",
+        "Ja, wenn man das iPhone kräftig schüttelt."
       ],
       "answer": 0,
       "cheer": "broesel",
-      "explain": "Bei Android sind es meist drei verbundene Punkte. Am iPhone ist es das Kästchen mit dem Pfeil. Beides ruft Brösel."
+      "praise": "Genau! Brösel kennt nur Signal, Mail und den Drucker.",
+      "explain": "Das Portal ist keine App, sondern eine Webseite. Im Teilen-Menü stehen nur Apps wie Signal und Mail. Ins Portal kommt das Foto, indem Du es im Portal hochlädst."
     },
     {
       "type": "sim",
@@ -60,32 +49,28 @@
       "prompt": "Brösel steht bereit. Ich möchte das Foto für mein Hängeregister ausdrucken. Wohin soll er es tragen?",
       "scene": "iphone-sharesheet",
       "hots": [
-        "person",
+        "signal",
         "mail",
-        "chat",
-        "portal",
-        "more",
         "copy",
-        "files",
         "print"
       ],
       "answer": "print",
-      "explain": "„Drucken“ steht unten in der Liste. Oben wären Personen und Apps, an die Brösel eine Kopie tragen würde."
+      "explain": "„Drucken“ steht unten in der Liste. Oben sind Signal und Mail, dahin würde Brösel eine Kopie tragen."
     },
     {
       "type": "mc",
       "speaker": "ordi",
-      "prompt": "Du teilst ein PDF über das Teilen-Menü in den Vereins-Chat. Was ist passiert?",
+      "prompt": "Du teilst ein PDF über das Teilen-Menü in die Vereinsgruppe bei Signal. Was ist passiert?",
       "options": [
         "Brösel hat eine Kopie in den Chat getragen. Das Original liegt weiter bei Dir.",
-        "Alle im Chat bearbeiten jetzt Dein Original.",
+        "Alle in der Gruppe bearbeiten jetzt Dein Original.",
         "Das PDF ist von Deinem Handy verschwunden.",
         "Brösel hat es aufgefressen."
       ],
       "answer": 0,
       "cheer": "broesel",
       "praise": "Kopie! Brösel nickt stolz.",
-      "explain": "Das Teilen-Menü macht eine Kopie und trägt sie hin. Ändert jemand im Chat etwas, ändert er nur seine Kopie."
+      "explain": "Das Teilen-Menü macht eine Kopie und trägt sie hin. Ändert jemand in der Gruppe etwas, ändert er nur seine Kopie."
     },
     {
       "type": "zuord",
@@ -98,34 +83,34 @@
           "right": "Eine Kopie im Postfach der Empfänger"
         },
         {
-          "left": "Chat",
+          "left": "Signal",
           "leftIcon": "chatapp",
           "right": "Eine Kopie im Gesprächsverlauf"
         },
         {
-          "left": "Portal",
-          "leftIcon": "portal",
-          "right": "Eine Kopie im Portal-Ordner, ab da gemeinsam genutzt"
+          "left": "Kopieren",
+          "leftIcon": "copy",
+          "right": "Eine Kopie zum Einfügen woanders"
         },
         {
-          "left": "Drucker",
+          "left": "Drucken",
           "leftIcon": "printer",
           "right": "Ein Blatt Papier"
         }
       ],
-      "explain": "Überall kommt eine Kopie an. Nur im Portal wird sie danach zur gemeinsamen Datei, auf die alle schauen. Beim Drucker eben auf Papier."
+      "explain": "Überall kommt eine Kopie an, beim Drucker eben auf Papier. Das Original bleibt auf Deinem iPhone."
     },
     {
       "type": "order",
       "speaker": "ordi",
-      "prompt": "Das Foto soll in den Sommerfest-Ordner im Portal. In welcher Reihenfolge?",
+      "prompt": "Das Foto soll trotzdem in den Sommerfest-Ordner im Portal. In welcher Reihenfolge?",
       "items": [
-        "Portal öffnen, in App oder Browser",
+        "Ecosia öffnen und das Portal aufrufen",
         "Den Ordner „Sommerfest“ öffnen",
         "Auf „Hochladen“ tippen",
         "Das Foto aus „Fotos“ auswählen und warten, bis es oben ist"
       ],
-      "explain": "Erst ins Portal, dann in den richtigen Ordner, dann hochladen und das Foto auswählen. Ab dann liegt es dort für alle."
+      "explain": "Ins Portal geht's nicht über Brösel, sondern übers Portal selbst: Ecosia auf, Portal auf, Ordner wählen, hochladen. Ab dann liegt das Foto dort für alle."
     },
     {
       "type": "wf",

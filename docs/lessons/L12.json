@@ -37,16 +37,16 @@
     {
       "type": "mc",
       "speaker": "kevin",
-      "prompt": "In der Handy-App finde ich die Festfotos-Galerie nicht. Was jetzt?",
+      "prompt": "Ich such seit einer Stunde die Portal-App im App Store. Hilfe!",
       "options": [
-        "Am Laptop das Portal im Browser öffnen. Da kann es oft mehr.",
-        "Die App fünfmal neu installieren.",
-        "Ein neues Handy kaufen.",
-        "Auf die Wolken am Himmel schauen."
+        "Gibt's nicht! Das Portal ist eine Webseite: Ecosia auf, Adresse rein.",
+        "Such weiter, irgendwann taucht sie auf.",
+        "Lad irgendeine App, die so ähnlich heißt.",
+        "Frag die Wolken."
       ],
       "answer": 0,
       "praise": "Genau! Pffft, macht der Sitzsack.",
-      "explain": "Die App kann oft weniger als das Portal im Browser. Am Laptop nachschauen ist der erste Schritt."
+      "explain": "Das Portal ist eine Web-App und läuft im Browser. Eine App dafür gibt es nicht."
     },
     {
       "type": "bild",

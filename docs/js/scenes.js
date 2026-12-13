@@ -155,7 +155,7 @@ const SCENES = {
   'iphone-home': () => {
     const apps = [
       ['camera', 'Kamera'], ['calculator', 'Rechner'], ['mail', 'Mail'], ['chatapp', 'Chat'],
-      ['folder', 'Dateien'], ['portal', 'VFO'], ['printer', 'Drucken'], ['usb', 'Stick'],
+      ['folder', 'Dateien'], ['pencil', 'Notizen'], ['printer', 'Drucken'], ['usb', 'Stick'],
     ];
     return `
     <div class="scene phone">
@@ -187,19 +187,12 @@ const SCENES = {
     <div class="ph-dim"></div>
     <div class="sheet">
       <div class="sheet-head"><span class="sheet-thumb">🖼️</span><div><b>Sommerfest-Zelt.jpg</b><small>Foto · 2,4 MB</small></div><span class="sheet-x">×</span></div>
-      <div class="sheet-row people">
-        <span data-hot="person"><span class="av" style="background:#e9e3f0">K</span><small>Kevin</small></span>
-        <span data-hot="person"><span class="av" style="background:#fde4e0">C</span><small>Chantal</small></span>
-      </div>
       <div class="sheet-row apps">
+        <span data-hot="signal">${ICONS.chatapp()}<small>Signal</small></span>
         <span data-hot="mail">${ICONS.mail()}<small>Mail</small></span>
-        <span data-hot="chat">${ICONS.chatapp()}<small>Chat</small></span>
-        <span data-hot="portal">${ICONS.portal()}<small>VFO</small></span>
-        <span data-hot="more"><span class="more">···</span><small>Mehr</small></span>
       </div>
       <div class="sheet-list">
         <span data-hot="copy">Kopieren <i>⧉</i></span>
-        <span data-hot="files">In „Dateien“ sichern <i>📁</i></span>
         <span data-hot="print">Drucken <i>🖨</i></span>
       </div>
     </div>`, 'dimmed'),
