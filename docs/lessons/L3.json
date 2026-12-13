@@ -1,0 +1,185 @@
+{
+  "id": "L3",
+  "title": "App oder Webseite?",
+  "character": "kevin",
+  "intro": {
+    "speaker": "kevin",
+    "lines": [
+      "Yo! Kevin-Leander Wolke, Praktikant. Ich hab auf meinem Handy 87 Apps. Und ich weiß bei keiner, was sie macht.",
+      "Manche Programme sind installiert: Die holt man sich einmal aufs Gerät, dann haben sie ein eigenes Symbol. Das ist eine App.",
+      "Andere laufen einfach im Browser, also hinter Pauls Fenster. Da tippt man nur die Adresse ein. Das ist eine Web-App.",
+      "Und das Portal? Ist eine Web-App! Da gibt's nix zu installieren. Hab ich trotzdem zweimal versucht."
+    ]
+  },
+  "outro": "App = installiert, mit eigenem Symbol. Web-App = läuft im Browser. Das Portal ist eine Web-App: Ecosia auf, Adresse rein, fertig. Keine App nötig.",
+  "exercises": [
+    {
+      "type": "mc",
+      "speaker": "ordi",
+      "prompt": "Woran erkennst Du am ehesten, dass ein Programm im Browser läuft?",
+      "options": [
+        "Oben ist eine Adresszeile, und drumherum ist Pauls Fenster (bei Dir Ecosia).",
+        "Es riecht nach frischem Toast.",
+        "Es hat ein besonders hübsches Symbol.",
+        "Es läuft nur, wenn Kevin in der Nähe ist."
+      ],
+      "answer": 0,
+      "cheer": "paul",
+      "praise": "Genau! Adresszeile heißt: Du bist im Browser.",
+      "explain": "Eine Web-App läuft im Browser. Darum siehst Du oben die Adresszeile und den Rahmen vom Fenster. Eine installierte App hat keine Adresszeile."
+    },
+    {
+      "type": "sort",
+      "speaker": "kevin",
+      "prompt": "Installiert oder im Browser? Hilf mir mal beim Aufräumen.",
+      "bins": [
+        {
+          "id": "app",
+          "label": "Installierte App",
+          "icon": "appstore"
+        },
+        {
+          "id": "web",
+          "label": "Läuft im Browser",
+          "icon": "globe"
+        }
+      ],
+      "cards": [
+        {
+          "text": "Taschenrechner am Laptop",
+          "bin": "app"
+        },
+        {
+          "text": "Signal am iPhone",
+          "bin": "app"
+        },
+        {
+          "text": "Ecosia selbst, das Programm mit dem Baum",
+          "bin": "app"
+        },
+        {
+          "text": "Das VFO-Portal",
+          "bin": "web"
+        },
+        {
+          "text": "DuckDuckGo-Suche",
+          "bin": "web"
+        }
+      ],
+      "explain": "Installiert ist, was ein eigenes Symbol auf dem Gerät hat: Rechner, Signal und sogar Ecosia selbst. Im Browser läuft, wofür Du eine Adresse eintippst: das Portal und DuckDuckGo."
+    },
+    {
+      "type": "sim",
+      "speaker": "kevin",
+      "prompt": "Ich such auf meinem iPhone die Portal-App. Gibt's aber nicht! Wo tippe ich stattdessen drauf, um ins Portal zu kommen?",
+      "scene": "iphone-home",
+      "hots": [
+        "camera",
+        "calculator",
+        "mail",
+        "chatapp",
+        "folder",
+        "pencil",
+        "printer",
+        "usb",
+        "tree",
+        "chatapp2",
+        "camera2"
+      ],
+      "answer": "tree",
+      "explain": "Auf den Baum, also Ecosia. Dort die Portal-Adresse eintippen oder aus dem Lesezeichen holen. Eine eigene Portal-App gibt es nicht."
+    },
+    {
+      "type": "sim",
+      "speaker": "paul",
+      "prompt": "Hier ist das Portal im Browser am iPhone. Tippe auf das, was verrät: Das ist der Browser, keine App.",
+      "scene": "iphone-browser",
+      "sceneOptions": {
+        "page": "portal",
+        "url": "portal.vfo-ev.example"
+      },
+      "hots": [
+        "address",
+        "page"
+      ],
+      "answer": "address",
+      "explain": "Die Adresszeile verrät es: Die gehört zu meinem Fenster, also zum Browser. Das Portal läuft immer so, am iPhone und am Laptop."
+    },
+    {
+      "type": "zuord",
+      "speaker": "ordi",
+      "prompt": "Was gehört zusammen?",
+      "pairs": [
+        {
+          "left": "Portal am Laptop in Ecosia",
+          "leftIcon": "laptop",
+          "right": "Großer Bildschirm, alles gut zu sehen"
+        },
+        {
+          "left": "Portal am iPhone in Ecosia",
+          "leftIcon": "phone",
+          "right": "Dieselben Daten, aber eng: manches steckt im Menü"
+        },
+        {
+          "left": "Taschenrechner",
+          "leftIcon": "calculator",
+          "right": "Installierte App mit eigenem Symbol"
+        }
+      ],
+      "explain": "Das Portal ist an beiden Geräten dieselbe Webseite, nur am iPhone enger. Der Taschenrechner ist eine echte, installierte App."
+    },
+    {
+      "type": "fall",
+      "speaker": "ordi",
+      "prompt": "Bernd will ins Portal. Wo geht's schief?",
+      "panels": [
+        {
+          "speaker": "bernd",
+          "icon": "appstore",
+          "text": "Ich such im App Store die VFO-App."
+        },
+        {
+          "speaker": "bernd",
+          "text": "Nicht gefunden! Ich lad einfach irgendeine App mit „Verein“ im Namen."
+        },
+        {
+          "speaker": "kevin",
+          "text": "Die will jetzt Dein Adressbuch. Und 4,99 Euro im Monat."
+        },
+        {
+          "speaker": "paul",
+          "icon": "tree",
+          "text": "Bernd! Das Portal öffnet man einfach in Ecosia."
+        }
+      ],
+      "answer": 1,
+      "cheer": "paul",
+      "explainRight": "Für eine Web-App braucht man keine App. Und fremde Apps mit ähnlichem Namen sind keine gute Idee.",
+      "explain": "Bild 2: Irgendeine fremde App zu laden ist riskant. Das Portal ist eine Webseite: Ecosia auf, Adresse rein, fertig."
+    },
+    {
+      "type": "mc",
+      "speaker": "kevin",
+      "prompt": "Am iPhone findest Du im Portal einen Knopf nicht. Was tust Du?",
+      "options": [
+        "Am Laptop im Portal nachschauen. Auf dem großen Bildschirm ist alles besser zu sehen.",
+        "Eine Portal-App suchen und installieren.",
+        "Das Handy kräftig schütteln.",
+        "Kevin fragen. Der weiß es aber auch nicht."
+      ],
+      "answer": 0,
+      "praise": "Laptop, Knopf gefunden. So einfach!",
+      "explain": "Am kleinen iPhone-Bildschirm ist manches versteckt oder umständlich. Am Laptop siehst Du dasselbe Portal mit mehr Platz. Eine App dafür gibt es nicht."
+    },
+    {
+      "type": "wf",
+      "speaker": "kevin",
+      "statement": "Fürs Portal muss ich mir erst eine App installieren.",
+      "answer": false,
+      "cheer": "ordi",
+      "praise": "Stimmt nicht! Kevin ist erleichtert.",
+      "explainRight": "Das Portal ist eine Web-App. Es läuft in Ecosia, am Laptop und am iPhone.",
+      "explain": "Das Portal ist eine Web-App. Ecosia öffnen, Adresse rein, anmelden. Nichts zu installieren."
+    }
+  ]
+}

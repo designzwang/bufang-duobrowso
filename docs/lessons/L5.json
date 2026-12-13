@@ -1,0 +1,142 @@
+{
+  "id": "L5",
+  "title": "Kevin und die Wolke",
+  "character": "kevin",
+  "intro": {
+    "speaker": "kevin",
+    "lines": [
+      "Wo die Getränkeliste ist? Liegt doch in der Cloud! ☁️",
+      "Wo genau? Ähm. Oben? Irgendwo da, wo die Wolken sind.",
+      "Ordi sagt, die Cloud ist gar keine Wolke, sondern ein Haufen Computer bei einem Anbieter. Mein Handy und mein Laptop gucken da nur rein.",
+      "Und manchmal gleichen sie Kopien ab. Das heißt dann „synchronisieren“. Klingt nach Schwimmen, ist es aber nicht."
+    ]
+  },
+  "outro": "Die Cloud ist ein fremder Computer im Internet. Handy und Laptop schauen hinein oder gleichen Kopien ab. Ohne Internet siehst Du vielleicht einen alten Stand.",
+  "exercises": [
+    {
+      "type": "mc",
+      "speaker": "kevin",
+      "prompt": "Also, wo ist die Cloud jetzt wirklich?",
+      "options": [
+        "Auf Computern eines Anbieters, in einem großen Rechenzentrum.",
+        "Im Himmel, direkt über meinem Haus.",
+        "In meinem Sitzsack.",
+        "Im WLAN-Kästchen im Flur."
+      ],
+      "answer": 0,
+      "praise": "Richtig! Pffft, macht der Sitzsack.",
+      "explain": "Die Cloud sind Computer eines Anbieters in einem Rechenzentrum. Kevins Sitzsack ist nur sehr gemütlich."
+    },
+    {
+      "type": "mc",
+      "speaker": "ordi",
+      "prompt": "Was heißt „synchronisieren“?",
+      "options": [
+        "Kopien auf mehreren Geräten werden abgeglichen, bis alle gleich sind.",
+        "Gleichzeitig ins Wasser springen.",
+        "Die Datei wird gelöscht.",
+        "Laptop und Handy singen zusammen."
+      ],
+      "answer": 0,
+      "cheer": "kevin",
+      "praise": "Genau! Kein Schwimmen nötig.",
+      "explain": "Synchronisieren heißt: Die Kopien auf Handy, Laptop und in der Wolke werden abgeglichen, bis alle den gleichen Stand haben."
+    },
+    {
+      "type": "sim",
+      "speaker": "kevin",
+      "prompt": "Mein Wolken-Ordner am Laptop. Welche Datei ist schon sicher in der Wolke angekommen?",
+      "scene": "laptop-files",
+      "hots": [
+        "ok",
+        "sync",
+        "err",
+        "only"
+      ],
+      "answer": "ok",
+      "explain": "Das Häkchen heißt: alles abgeglichen. Die Pfeile heißen: wird gerade abgeglichen. Das rote Ausrufezeichen heißt: Da klemmt was."
+    },
+    {
+      "type": "sim",
+      "speaker": "kevin",
+      "prompt": "Und bei welcher Datei klemmt's? Die muss ich mir anschauen.",
+      "scene": "laptop-files",
+      "hots": [
+        "ok",
+        "sync",
+        "err",
+        "only"
+      ],
+      "answer": "err",
+      "explain": "Das rote Ausrufezeichen zeigt ein Problem. Die Datei ist vielleicht nicht in der Wolke angekommen. Kevin sollte draufschauen."
+    },
+    {
+      "type": "bild",
+      "speaker": "ordi",
+      "prompt": "Welches Symbol heißt oft: Die Datei liegt nur in der Wolke. Ohne Internet kommst Du nicht ran.",
+      "options": [
+        {
+          "icon": "cloud",
+          "label": "Leere Wolke"
+        },
+        {
+          "icon": "cloudok",
+          "label": "Wolke mit Häkchen"
+        },
+        {
+          "icon": "cloudsync",
+          "label": "Wolke mit Pfeilen"
+        },
+        {
+          "icon": "clouderr",
+          "label": "Wolke mit Ausrufezeichen"
+        }
+      ],
+      "answer": 0,
+      "explain": "Bei vielen Wolken-Programmen heißt eine leere Wolke: nur online. Das Häkchen heißt: abgeglichen. Pfeile: wird gerade abgeglichen. Ausrufezeichen: Problem."
+    },
+    {
+      "type": "luecke",
+      "speaker": "ordi",
+      "text": "Ändere ich die Datei am Laptop, sehe ich die Änderung am Handy erst, wenn ___.",
+      "words": [
+        "beide Internet hatten",
+        "ich das Handy schüttle",
+        "Vollmond ist",
+        "Kevin Pause macht"
+      ],
+      "answer": "beide Internet hatten",
+      "explain": "Die Änderung muss erst vom Laptop in die Wolke und von dort aufs Handy. Dafür brauchen beide Internet."
+    },
+    {
+      "type": "wf",
+      "speaker": "kevin",
+      "statement": "Was in der Cloud liegt, kann ich auch ohne Internet immer im neuesten Stand öffnen.",
+      "answer": false,
+      "cheer": "ordi",
+      "praise": "Stimmt nicht, gut aufgepasst!",
+      "explainRight": "Ohne Internet siehst Du höchstens die letzte Kopie auf Deinem Gerät. Die kann veraltet sein.",
+      "explain": "Ohne Internet gibt's keinen Abgleich. Du siehst dann höchstens die letzte Kopie auf Deinem Gerät, und die kann veraltet sein."
+    },
+    {
+      "type": "chat",
+      "prompt": "Kevin schreibt Dir. Was antwortest Du?",
+      "messages": [
+        {
+          "from": "kevin",
+          "text": "Die Getränkeliste? Ist doch in der Cloud! ☁️"
+        }
+      ],
+      "options": [
+        "Super! In welchem Ordner genau? Schick mir am besten den Link.",
+        "Ah, dann schau ich mal aus dem Fenster.",
+        "Dann warte ich, bis sie runterregnet.",
+        "Alles klar, ich durchsuche einfach alle Wolken."
+      ],
+      "answer": 0,
+      "cheer": "kevin",
+      "praise": "Kevin schickt den Link. Und ist ein bisschen stolz.",
+      "explain": "„In der Cloud“ ist keine Adresse. Frag nach dem genauen Ordner oder gleich nach dem Link."
+    }
+  ]
+}

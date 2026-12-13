@@ -1,0 +1,188 @@
+{
+  "id": "L8",
+  "title": "Ritas Schlüssel",
+  "character": "rita",
+  "intro": {
+    "speaker": "rita",
+    "lines": [
+      "Rita Schlüsselbund, Hausmeisterin. 214 Schlüssel. Und zu jedem weiß ich, wer rein darf.",
+      "Im Portal heißt „Teilen“ oft was ganz anderes als bei Brösel. Da trägt keiner was herum.",
+      "Ich gebe jemandem einen Schlüssel zu einem Raum. Die Datei bleibt, wo sie ist. Wer den Schlüssel hat, kommt rein.",
+      "Es gibt Schlüssel zum Gucken und Schlüssel zum Bearbeiten. Und es gibt verschiedene Räume. Klingeling!"
+    ]
+  },
+  "outro": "Ritas Teilen heißt: Schlüssel geben. Die Datei bleibt an ihrem Platz, und der Raum bestimmt, wer reinkommt.",
+  "exercises": [
+    {
+      "type": "mc",
+      "speaker": "rita",
+      "prompt": "Ich teile den Ordner „Sommerfest“ im Portal mit Dir. Was passiert?",
+      "options": [
+        "Du bekommst Zugang zum Ordner. Die Dateien bleiben, wo sie sind.",
+        "Brösel bringt Dir von jeder Datei eine Kopie.",
+        "Der Ordner wird in zwei Hälften geteilt.",
+        "Ich schicke Dir 214 Schlüssel per Post."
+      ],
+      "answer": 0,
+      "praise": "Genau. Ein Schlüssel, kein Paket.",
+      "explain": "Beim Teilen im Portal bekommst Du einen Schlüssel zum Ordner. Es wird nichts kopiert, alle schauen auf dieselben Dateien."
+    },
+    {
+      "type": "zuord",
+      "speaker": "rita",
+      "prompt": "Welcher Raum passt wozu?",
+      "pairs": [
+        {
+          "left": "Nur ich",
+          "leftIcon": "lock",
+          "right": "Meine Notizen zum Festablauf"
+        },
+        {
+          "left": "Mit Einzelnen geteilt",
+          "leftIcon": "people",
+          "right": "Ein Entwurf, den ich mit Hedwig abstimme"
+        },
+        {
+          "left": "Team-Raum",
+          "leftIcon": "team",
+          "right": "Unterlagen fürs Orga-Team"
+        },
+        {
+          "left": "Ganze Organisation",
+          "leftIcon": "building",
+          "right": "Die Vereinssatzung für alle Mitglieder"
+        },
+        {
+          "left": "Jeder mit Link",
+          "leftIcon": "link",
+          "right": "Das Festplakat, das auch Nachbarn sehen dürfen"
+        }
+      ],
+      "explain": "Je größer der Kreis, desto größer der Raum: erst nur Du, dann einzelne Leute, dann ein Team, dann alle im Verein. „Jeder mit Link“ heißt: auch Fremde, wenn sie den Link haben."
+    },
+    {
+      "type": "sort",
+      "speaker": "rita",
+      "prompt": "Welchen Schlüssel braucht wer?",
+      "bins": [
+        {
+          "id": "read",
+          "label": "Darf lesen",
+          "icon": "eye"
+        },
+        {
+          "id": "edit",
+          "label": "Darf bearbeiten",
+          "icon": "pencil"
+        }
+      ],
+      "cards": [
+        {
+          "text": "Hedwig korrigiert die Kuchenliste",
+          "bin": "edit"
+        },
+        {
+          "text": "Mitglieder schauen den Ablaufplan an",
+          "bin": "read"
+        },
+        {
+          "text": "Kevin trägt Getränke in die Liste ein",
+          "bin": "edit"
+        },
+        {
+          "text": "Bernd soll das Protokoll prüfen, aber nichts ändern",
+          "bin": "read"
+        }
+      ],
+      "explain": "Wer etwas ändern muss, braucht den Bearbeiten-Schlüssel. Wer nur schauen soll, bekommt den Lesen-Schlüssel. Bernd zuliebe."
+    },
+    {
+      "type": "mc",
+      "speaker": "ordi",
+      "prompt": "Die Einladungsliste soll das Orga-Team bearbeiten, aber nicht alle Mitglieder sehen. Wohin damit?",
+      "options": [
+        "In den Team-Raum vom Orga-Team.",
+        "In „Jeder mit Link“.",
+        "Auf Hedwigs Laptop.",
+        "An die Pinnwand im Vereinsheim."
+      ],
+      "answer": 0,
+      "cheer": "rita",
+      "explain": "Der Team-Raum ist genau dafür da: Das Orga-Team kommt rein, alle anderen nicht. „Jeder mit Link“ wäre viel zu offen."
+    },
+    {
+      "type": "wf",
+      "speaker": "kevin",
+      "statement": "Wer den Link hat, kann immer alles bearbeiten.",
+      "answer": false,
+      "cheer": "rita",
+      "praise": "Stimmt nicht! Klingeling.",
+      "explainRight": "Ein Link ist nur der Weg zur Tür. Was man drinnen darf, steht auf dem Schlüssel.",
+      "explain": "Ein Link führt nur zur Tür. Ob man rein darf, und ob nur zum Lesen oder auch zum Bearbeiten, legt Rita beim Teilen fest."
+    },
+    {
+      "type": "fall",
+      "speaker": "rita",
+      "prompt": "Kevin soll die Mitgliederliste mit dem Vorstand teilen. Wo geht's schief?",
+      "panels": [
+        {
+          "speaker": "kevin",
+          "text": "Ich soll die Mitgliederliste mit dem Vorstand teilen."
+        },
+        {
+          "speaker": "kevin",
+          "icon": "link",
+          "text": "Easy: „Jeder mit Link“ und ab damit in den Vereins-Chat!"
+        },
+        {
+          "speaker": "chantal",
+          "text": "Mein Schwager hat den Link weitergeleitet. Der kennt jetzt alle Adressen."
+        },
+        {
+          "speaker": "rita",
+          "icon": "key",
+          "text": "Ein Schlüssel nur für den Vorstand hätte gereicht."
+        }
+      ],
+      "answer": 1,
+      "cheer": "rita",
+      "explain": "Bild 2: „Jeder mit Link“ ist für private Listen viel zu offen. Wer den Link weitergibt, lässt Fremde rein. Besser: nur den Vorstand einladen."
+    },
+    {
+      "type": "sim",
+      "speaker": "rita",
+      "prompt": "Bernd soll die Einladungsliste auch bearbeiten dürfen. Wo stellst Du das ein?",
+      "scene": "portal-sharedialog",
+      "hots": [
+        "invite",
+        "perm-team",
+        "perm-bernd",
+        "link",
+        "cancel",
+        "done"
+      ],
+      "answer": "perm-bernd",
+      "explain": "In Bernds Zeile steht „Darf lesen“. Da tippst Du drauf und wählst „Darf bearbeiten“. So bekommt er den anderen Schlüssel."
+    },
+    {
+      "type": "chat",
+      "prompt": "Bernd schreibt Dir. Was antwortest Du?",
+      "messages": [
+        {
+          "from": "bernd",
+          "text": "Ich komm nicht in den Ordner „Sommerfest“. Schick mir doch alle Dateien schnell als Anhang? 📎"
+        }
+      ],
+      "options": [
+        "Ich bitte Rita, Dir einen Schlüssel zum Ordner zu geben. Dann siehst Du immer den neuesten Stand.",
+        "Klar, alle 37 Dateien als Anhang, kommt sofort.",
+        "Kletter halt durchs Fenster.",
+        "Ich stell den Ordner auf „Jeder mit Link“, dann kommt jeder rein."
+      ],
+      "answer": 0,
+      "cheer": "rita",
+      "praise": "Rita sucht schon den passenden Schlüssel.",
+      "explain": "Ein Schlüssel ist besser als 37 Kopien. Und „Jeder mit Link“ wäre viel zu offen."
+    }
+  ]
+}

@@ -18,10 +18,22 @@
       "speaker": "paul",
       "prompt": "Am Laptop klemmt das Portal. Welches Symbol ist der Hintereingang?",
       "options": [
-        { "icon": "waves", "label": "Blau-grüne Wellen" },
-        { "icon": "compass", "label": "Blauer Kompass" },
-        { "icon": "tree", "label": "Baum" },
-        { "icon": "calculator", "label": "Taschenrechner" }
+        {
+          "icon": "waves",
+          "label": "Blau-grüne Wellen"
+        },
+        {
+          "icon": "compass",
+          "label": "Blauer Kompass"
+        },
+        {
+          "icon": "tree",
+          "label": "Baum"
+        },
+        {
+          "icon": "calculator",
+          "label": "Taschenrechner"
+        }
       ],
       "answer": 0,
       "explain": "Am Laptop sind die blau-grünen Wellen der Hintereingang. Der Kompass ist der Hintereingang am iPhone, der Baum ist der Haupteingang."
@@ -31,10 +43,22 @@
       "speaker": "paul",
       "prompt": "Und am iPhone? Welches Symbol ist dort der Hintereingang?",
       "options": [
-        { "icon": "compass", "label": "Blauer Kompass" },
-        { "icon": "waves", "label": "Blau-grüne Wellen" },
-        { "icon": "tree", "label": "Baum" },
-        { "icon": "camera", "label": "Kamera" }
+        {
+          "icon": "compass",
+          "label": "Blauer Kompass"
+        },
+        {
+          "icon": "waves",
+          "label": "Blau-grüne Wellen"
+        },
+        {
+          "icon": "tree",
+          "label": "Baum"
+        },
+        {
+          "icon": "camera",
+          "label": "Kamera"
+        }
       ],
       "answer": 0,
       "explain": "Am iPhone ist der blaue Kompass der Hintereingang. Die Wellen gibt's nur am Laptop."
@@ -64,20 +88,40 @@
       "speaker": "paul",
       "prompt": "Kevin hat ein Problem mit dem Portal. Tippe auf das Bild, wo es schiefläuft.",
       "panels": [
-        { "speaker": "kevin", "text": "Im Portal tut der Speichern-Knopf nichts." },
-        { "speaker": "kevin", "icon": "portal", "text": "Ich lösch einfach alles und installier's neu!" },
-        { "speaker": "kevin", "text": "Dritter Versuch. Geht immer noch nicht. 😩" },
-        { "speaker": "paul", "icon": "waves", "text": "Psst, Kevin! Hintereingang?" }
+        {
+          "speaker": "kevin",
+          "text": "Im Portal tut der Speichern-Knopf nichts."
+        },
+        {
+          "speaker": "kevin",
+          "icon": "tree",
+          "text": "Ich lösch einfach Ecosia und installier's neu!"
+        },
+        {
+          "speaker": "kevin",
+          "text": "Dritter Versuch. Geht immer noch nicht. 😩"
+        },
+        {
+          "speaker": "paul",
+          "icon": "waves",
+          "text": "Psst, Kevin! Hintereingang?"
+        }
       ],
       "answer": 1,
-      "explain": "Bild 2: Löschen und neu installieren hilft hier nicht. Der Hintereingang hätte gereicht: Wellen öffnen, Portal-Adresse rein, anmelden."
+      "explain": "Bild 2: Ecosia löschen und neu installieren hilft hier nicht. Der Hintereingang hätte gereicht: Wellen öffnen, Portal-Adresse rein, anmelden."
     },
     {
       "type": "chat",
       "prompt": "Chantal schreibt Dir. Was antwortest Du?",
       "messages": [
-        { "from": "chantal", "text": "Bei mir lädt der Kalender im Portal nicht!! 😩" },
-        { "from": "chantal", "text": "Hab schon dreimal auf Neu laden gedrückt." }
+        {
+          "from": "chantal",
+          "text": "Bei mir lädt der Kalender im Portal nicht!! 😩"
+        },
+        {
+          "from": "chantal",
+          "text": "Hab schon dreimal auf Neu laden gedrückt."
+        }
       ],
       "options": [
         "Nimm den Hintereingang: Wellen-Symbol öffnen, Portal-Adresse rein, anmelden.",

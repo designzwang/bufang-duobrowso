@@ -53,9 +53,14 @@ Jede Lektion hat `intro` (Figur + Sätze), `outro` und eine Liste `exercises`. G
 | `sim` | `scene`, optional `sceneOptions`, `hots` (antippbare Bereiche), `answer` |
 | `chat` | `messages` (`{from, text}`), `options`, `answer` |
 | `fall` | `panels` (`{speaker, text, icon}`), `answer` (Index des Bilds mit dem Fehler) |
+| `zuord` | `pairs` (`{left, right, leftIcon?, rightIcon?}`), links antippen, dann rechts den Partner |
 
 Symbole für `icon`: `tree`, `waves`, `compass`, `calculator`, `folder`, `camera`, `mail`, `attachment`, `chatapp`, `usb`, `link`, `portal`, `copy`, `printer`, `door`, `search`.
 
-Bildschirme für `scene`: `laptop-browser` (Bereiche `frame`, `address`, `page`, `pagesearch`), `iphone-browser` (dieselben; `sceneOptions.addressbar`: `top` oder `bottom`), `laptop-taskbar` und `iphone-home` (Bereiche = Symbolnamen).
+Bildschirme für `scene`: `laptop-browser` (Bereiche `frame`, `address`, `page`, `pagesearch`), `iphone-browser` (dieselben; `sceneOptions.addressbar`: `top` oder `bottom`), `laptop-taskbar` und `iphone-home` (Bereiche = Symbolnamen). Mit `sceneOptions.page: "portal"` zeigen beide Browser-Bildschirme das erfundene VFO-Portal.
+
+Weitere Bildschirme: `iphone-photo` (`share`, `fav`, `info`, `trash`, `edit`), `iphone-sharesheet` (`person`, `mail`, `chat`, `portal`, `more`, `copy`, `files`, `print`), `laptop-files` (Seitenleiste `desktop`, `downloads`, `documents`, `pictures`, `cloud`, `pc`; Dateien `ok`, `sync`, `err`, `only`; eigene Dateien über `sceneOptions.files` als `[Name, Symbol, Bereich]`), `portal-doc` (`cursor`, `comment`, `history`, `share`, `download`), `portal-board` (`title`, `assignee`, `due`, `save`), `portal-plan` (`<dienst>-1` / `<dienst>-2`, z. B. `kuchen-1`), `portal-sharedialog` (`invite`, `perm-team`, `perm-bernd`, `link`, `cancel`, `done`).
+
+Eine Lektion mit `"finale": true` zeigt am Ende ein Feuerwerk mit der ganzen Truppe.
 
 Nach dem Ändern von Dateien in `docs/lessons/` beim Ausrollen in `docs/sw.js` die Liste `CORE` prüfen, falls neue Lektionsdateien dazukommen.

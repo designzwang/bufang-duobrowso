@@ -1,0 +1,165 @@
+{
+  "id": "L4",
+  "title": "Wo wohnt meine Datei?",
+  "character": "hedwig",
+  "intro": {
+    "speaker": "hedwig",
+    "lines": [
+      "Krawuttke. Hedwig Krawuttke. Archivarin beim VFO seit 1987.",
+      "Bei mir hat alles seinen Platz. Jede Datei liegt in meinem Schrank, also auf meinem Laptop. Da kommt keiner dran!",
+      "Das ist sehr sicher. Und manchmal sehr unpraktisch. Denn da kommt wirklich keiner dran.",
+      "Eine Datei wohnt immer irgendwo konkret: auf dem Handy, auf dem Laptop oder auf einem fremden Computer im Internet. Schauen wir mal, wo."
+    ]
+  },
+  "outro": "Jede Datei wohnt an einem bestimmten Ort: Handy, Laptop oder ein Computer im Internet. Was nur auf einem Gerät liegt, kommt sonst keiner ran.",
+  "exercises": [
+    {
+      "type": "mc",
+      "speaker": "hedwig",
+      "prompt": "Wo liegt eine Datei?",
+      "options": [
+        "Immer an einem bestimmten Ort: auf dem Handy, auf dem Laptop oder auf einem Computer im Internet.",
+        "Irgendwo im Internet. Das schwebt da so rum.",
+        "In der Steckdose.",
+        "Ganz vorne im Bildschirm."
+      ],
+      "answer": 0,
+      "praise": "Jawoll. Ordnung muss sein. Bonk!",
+      "explain": "Eine Datei liegt immer an einem bestimmten Ort. Auch „im Internet“ heißt: auf einem ganz bestimmten Computer, nur eben nicht auf Deinem."
+    },
+    {
+      "type": "bild",
+      "speaker": "hedwig",
+      "prompt": "Du hast gerade mit dem iPhone das Festzelt fotografiert. Wo liegt das Foto jetzt?",
+      "options": [
+        {
+          "icon": "phone",
+          "label": "Auf dem iPhone"
+        },
+        {
+          "icon": "laptop",
+          "label": "Auf dem Laptop"
+        },
+        {
+          "icon": "portal",
+          "label": "Von selbst im Portal"
+        },
+        {
+          "icon": "printer",
+          "label": "Im Drucker"
+        }
+      ],
+      "answer": 0,
+      "explain": "Zuerst liegt es auf dem iPhone, in „Fotos“. Ist dort eine Wolke eingeschaltet, kommt später eine Kopie dazu (dazu mehr bei Kevin). Ins Portal kommt es nur, wenn Du es hochlädst."
+    },
+    {
+      "type": "zuord",
+      "speaker": "ordi",
+      "prompt": "Wo wohnt was? Verbinde den Ort mit der Beschreibung.",
+      "pairs": [
+        {
+          "left": "Fotos (bunte Blüte)",
+          "leftIcon": "photos",
+          "right": "iPhone: hier landen Deine Handy-Fotos"
+        },
+        {
+          "left": "Dateien (blauer Ordner)",
+          "leftIcon": "folder",
+          "right": "iPhone: Dokumente, die Du am Handy gesichert hast"
+        },
+        {
+          "left": "Desktop",
+          "right": "Laptop: die Fläche hinter allen Fenstern"
+        },
+        {
+          "left": "Downloads",
+          "leftIcon": "download",
+          "right": "Laptop: hier landet, was Du aus dem Internet holst"
+        }
+      ],
+      "explain": "Am iPhone wohnen Fotos in „Fotos“ und Dokumente in „Dateien“. Am Laptop landet alles Heruntergeladene in „Downloads“, und der Desktop ist die Fläche hinter den Fenstern."
+    },
+    {
+      "type": "sim",
+      "speaker": "hedwig",
+      "prompt": "Du hast die Einladung im Browser heruntergeladen. Wo findest Du sie am Laptop? Tippe auf den Ort.",
+      "scene": "laptop-files",
+      "sceneOptions": {
+        "title": "Dieser PC",
+        "files": [
+          [
+            "Satzung.pdf",
+            "laptop",
+            "f1"
+          ],
+          [
+            "Kuchenrezept.docx",
+            "laptop",
+            "f2"
+          ]
+        ]
+      },
+      "hots": [
+        "desktop",
+        "downloads",
+        "documents",
+        "pictures",
+        "cloud",
+        "pc"
+      ],
+      "answer": "downloads",
+      "explain": "Was Du aus dem Internet herunterlädst, landet am Laptop im Ordner „Downloads“. Da sammelt sich mit der Zeit einiges an."
+    },
+    {
+      "type": "wf",
+      "speaker": "hedwig",
+      "statement": "Was auf meinem Laptop liegt, sieht mein Handy automatisch.",
+      "answer": false,
+      "cheer": "hedwig",
+      "praise": "Stimmt nicht! Mein Schrank, meine Akten.",
+      "explainRight": "Laptop und Handy sind zwei getrennte Schränke. Damit beide dasselbe sehen, braucht es einen gemeinsamen Ort, zum Beispiel das Portal.",
+      "explain": "Laptop und Handy sind zwei getrennte Schränke. Was nur auf dem Laptop liegt, sieht das Handy nicht. Dafür braucht es einen gemeinsamen Ort im Internet, etwa das Portal."
+    },
+    {
+      "type": "order",
+      "speaker": "ordi",
+      "prompt": "Das Foto vom iPhone soll an den Laptop. Am einfachsten über das Portal. In welcher Reihenfolge?",
+      "items": [
+        "Am iPhone das Portal öffnen und den Sommerfest-Ordner wählen",
+        "Das Foto aus „Fotos“ hochladen",
+        "Am Laptop das Portal öffnen",
+        "Das Foto im Sommerfest-Ordner anschauen"
+      ],
+      "explain": "Erst vom iPhone ins Portal hochladen, dann am Laptop im Portal anschauen. Das Portal ist der gemeinsame Ort zwischen den beiden Geräten."
+    },
+    {
+      "type": "mc",
+      "speaker": "bernd",
+      "prompt": "Hedwigs Laptop ist kaputt. Was ist mit den Dateien, die nur dort lagen?",
+      "options": [
+        "Die stecken im kaputten Gerät. Ohne Kopie woanders kommt keiner ran.",
+        "Die springen automatisch aufs Handy.",
+        "Die liegen im Internet, weil der Laptop mal online war.",
+        "Die hat der Drucker noch im Kopf."
+      ],
+      "answer": 0,
+      "cheer": "hedwig",
+      "praise": "Leider ja. Hedwig druckt jetzt alles doppelt aus.",
+      "explain": "Was nur auf einem Gerät liegt, ist mit dem Gerät weg oder zumindest erst mal unerreichbar. Online gewesen zu sein, legt keine Kopie an."
+    },
+    {
+      "type": "luecke",
+      "speaker": "hedwig",
+      "text": "Was nur auf meinem Laptop liegt, kann sonst ___ sehen.",
+      "words": [
+        "niemand",
+        "jeder",
+        "der Drucker",
+        "mein Goldfisch"
+      ],
+      "answer": "niemand",
+      "praise": "Niemand! Nicht mal mein Goldfisch.",
+      "explain": "Niemand. Der Laptop ist Hedwigs privater Schrank. Sicher, aber für andere zu."
+    }
+  ]
+}

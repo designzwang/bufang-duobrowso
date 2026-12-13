@@ -1,0 +1,180 @@
+{
+  "id": "L11",
+  "title": "Günther sagt „Mach ich!“",
+  "character": "guenther",
+  "intro": {
+    "speaker": "guenther",
+    "lines": [
+      "Günther Zuständig, Einsatzleiter! Wenn im Chat jemand fragt „Wer macht das?“, rufe ich sofort: „Mach ich!“",
+      "Und dann … äh … was war nochmal die Frage?",
+      "Ordi sagt, im Portal gibt's dafür ein Aufgaben-Board. Da bekommt jede Aufgabe einen Namen, eine zuständige Person und ein Datum.",
+      "Und einen Einsatzplan, auf dem steht, wer wann Dienst hat. Klingt nach Arbeit. Zeig mal!"
+    ]
+  },
+  "outro": "Eine Aufgabe im Chat gehört niemandem. Im Aufgaben-Board hat sie Namen, Person und Datum. Wer wann Dienst hat, steht im Einsatzplan.",
+  "exercises": [
+    {
+      "type": "fall",
+      "speaker": "ordi",
+      "prompt": "Wo geht's schief?",
+      "panels": [
+        {
+          "speaker": "bernd",
+          "icon": "chatapp",
+          "text": "Wer bestellt den Bierwagen fürs Sommerfest?"
+        },
+        {
+          "speaker": "guenther",
+          "text": "Mach ich! (im Gruppenchat)"
+        },
+        {
+          "speaker": "guenther",
+          "text": "(drei Wochen und 412 Nachrichten später …)"
+        },
+        {
+          "speaker": "kevin",
+          "icon": "beer",
+          "text": "Sommerfest. Kein Bier. 😱"
+        }
+      ],
+      "answer": 1,
+      "cheer": "guenther",
+      "explain": "Bild 2: Ein „Mach ich!“ im Chat ist noch keine Aufgabe. Im Aufgaben-Board hätte sie Günthers Namen und ein Datum, und alle hätten nachschauen können."
+    },
+    {
+      "type": "sort",
+      "speaker": "guenther",
+      "prompt": "Schieb die Kärtchen in die richtige Spalte!",
+      "bins": [
+        {
+          "id": "open",
+          "label": "Offen"
+        },
+        {
+          "id": "doing",
+          "label": "In Arbeit"
+        },
+        {
+          "id": "done",
+          "label": "Erledigt"
+        }
+      ],
+      "cards": [
+        {
+          "text": "Bierwagen bestellen (noch keiner angefangen)",
+          "bin": "open"
+        },
+        {
+          "text": "Plakate drucken (liegt noch rum)",
+          "bin": "open"
+        },
+        {
+          "text": "Kuchenliste (Hedwig telefoniert gerade alle ab)",
+          "bin": "doing"
+        },
+        {
+          "text": "Grillkohle (Kevin ist gerade im Baumarkt)",
+          "bin": "doing"
+        },
+        {
+          "text": "Zelt reservieren (Bestätigung ist da)",
+          "bin": "done"
+        }
+      ],
+      "explain": "Offen: Keiner hat angefangen. In Arbeit: Jemand ist gerade dran. Erledigt: fertig und bestätigt."
+    },
+    {
+      "type": "sim",
+      "speaker": "guenther",
+      "prompt": "Neue Aufgabe „Grillkohle besorgen“. Die soll Rita bekommen. Wo trägst Du sie ein?",
+      "scene": "portal-board",
+      "hots": [
+        "title",
+        "assignee",
+        "due",
+        "save"
+      ],
+      "answer": "assignee",
+      "explain": "Bei „Zuständig“ wählst Du die Person aus. Dann steht Ritas Name an der Aufgabe, und sie bekommt Bescheid."
+    },
+    {
+      "type": "sim",
+      "speaker": "rita",
+      "prompt": "Und bis wann soll ich das erledigen? Tippe auf die Stelle für das Datum.",
+      "scene": "portal-board",
+      "hots": [
+        "title",
+        "assignee",
+        "due",
+        "save"
+      ],
+      "answer": "due",
+      "explain": "Bei „Fällig am“ kommt das Datum hin. Dann weiß Rita, bis wann, und das Portal kann sie rechtzeitig erinnern."
+    },
+    {
+      "type": "mc",
+      "speaker": "ordi",
+      "prompt": "Du bekommst eine Benachrichtigung: „Dir wurde eine Aufgabe zugewiesen.“ Wo findest Du sie?",
+      "options": [
+        "Im Aufgaben-Board im Portal, mit Deinem Namen dran.",
+        "Im Gruppenchat, irgendwo zwischen den Kuchenfotos.",
+        "Im Briefkasten vorm Haus.",
+        "Bei Günther. Der weiß es aber nicht mehr."
+      ],
+      "answer": 0,
+      "cheer": "guenther",
+      "praise": "Gefunden! Klick-Zack!",
+      "explain": "Zugewiesene Aufgaben stehen im Aufgaben-Board, mit Deinem Namen. Oft gibt es dort auch eine Ansicht „Meine Aufgaben“."
+    },
+    {
+      "type": "chat",
+      "prompt": "Bernd schreibt Dir. Was antwortest Du?",
+      "messages": [
+        {
+          "from": "bernd",
+          "text": "Wer hat am Samstag eigentlich Grill-Dienst? Hab im Chat gefragt, keiner antwortet."
+        }
+      ],
+      "options": [
+        "Steht im Einsatzplan im Portal: Samstag von 18 bis 22 Uhr haben Kevin und ich Grill-Dienst.",
+        "Frag in drei Tagen nochmal im Chat.",
+        "Ich glaub, Günther hat „Mach ich!“ gerufen.",
+        "Grill-Dienst hat, wer zuerst Hunger hat."
+      ],
+      "answer": 0,
+      "cheer": "bernd",
+      "praise": "Bernd notiert es. Auf Papier, aber immerhin.",
+      "explain": "Wer wann Dienst hat, steht im Einsatzplan. Da muss niemand im Chat herumfragen."
+    },
+    {
+      "type": "sim",
+      "speaker": "hedwig",
+      "prompt": "Hier ist der Einsatzplan. Wer hat Samstag von 14 bis 18 Uhr Kuchendienst? Tippe auf den Namen.",
+      "scene": "portal-plan",
+      "hots": [
+        "aufbau-1",
+        "aufbau-2",
+        "kuchen-1",
+        "kuchen-2",
+        "grill-1",
+        "grill-2",
+        "getränke-1",
+        "getränke-2",
+        "abbau-1",
+        "abbau-2"
+      ],
+      "answer": "kuchen-1",
+      "explain": "In der Zeile „Kuchen“ und der Spalte „14–18 Uhr“ steht Hedwig. Natürlich. Bonk!"
+    },
+    {
+      "type": "wf",
+      "speaker": "guenther",
+      "statement": "Wenn ich eine Aufgabe im Board auf „Erledigt“ schiebe, sehen das alle anderen auch.",
+      "answer": true,
+      "cheer": "guenther",
+      "praise": "Stimmt! Klick-Zack!",
+      "explainRight": "Das Board liegt im Portal, alle schauen auf dasselbe. Kein „Hast Du schon?“ im Chat mehr nötig.",
+      "explain": "Doch, stimmt! Das Board liegt im Portal, alle schauen auf dasselbe. Wer reinschaut, sieht den Haken sofort."
+    }
+  ]
+}

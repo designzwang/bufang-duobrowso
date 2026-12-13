@@ -4,15 +4,15 @@
   "lessons": [
     { "id": "L1", "title": "Pförtner Paul öffnet Türen", "character": "paul", "available": true, "sticker": { "emoji": "🪟", "name": "Pauls Fenster" } },
     { "id": "L2", "title": "Die Tür klemmt? Hintereingang!", "character": "paul", "available": true, "sticker": { "emoji": "🚪", "name": "Hintereingang" } },
-    { "id": "L3", "title": "App oder Webseite?", "character": "kevin", "available": false, "sticker": { "emoji": "📱", "name": "App-Detektiv" } },
-    { "id": "L4", "title": "Wo wohnt meine Datei?", "character": "hedwig", "available": false, "sticker": { "emoji": "🗄️", "name": "Hedwigs Schrank" } },
-    { "id": "L5", "title": "Kevin und die Wolke", "character": "kevin", "available": false, "sticker": { "emoji": "☁️", "name": "Kevins Wolke" } },
+    { "id": "L3", "title": "App oder Webseite?", "character": "kevin", "available": true, "sticker": { "emoji": "📱", "name": "App-Detektiv" } },
+    { "id": "L4", "title": "Wo wohnt meine Datei?", "character": "hedwig", "available": true, "sticker": { "emoji": "🗄️", "name": "Hedwigs Schrank" } },
+    { "id": "L5", "title": "Kevin und die Wolke", "character": "kevin", "available": true, "sticker": { "emoji": "☁️", "name": "Kevins Wolke" } },
     { "id": "L6", "title": "Bernds Anhang-Lawine", "character": "bernd", "available": true, "sticker": { "emoji": "📎", "name": "Büroklammer-Orden" } },
-    { "id": "L7", "title": "Brösel stapft los", "character": "broesel", "available": false, "sticker": { "emoji": "🦕", "name": "Brösels Tasche" } },
-    { "id": "L8", "title": "Ritas Schlüssel", "character": "rita", "available": false, "sticker": { "emoji": "🔑", "name": "Ritas Schlüssel" } },
-    { "id": "L9", "title": "Alle an einem Dokument", "character": "ordi", "available": false, "sticker": { "emoji": "✍️", "name": "Team-Feder" } },
-    { "id": "L10", "title": "Chantal sucht ihre Nachricht", "character": "chantal", "available": false, "sticker": { "emoji": "💬", "name": "Plauderkanal" } },
-    { "id": "L11", "title": "Günther sagt „Mach ich!“", "character": "guenther", "available": false, "sticker": { "emoji": "✅", "name": "Erledigt-Haken" } },
-    { "id": "L12", "title": "Das Sommerfest", "character": "broesel", "available": false, "sticker": { "emoji": "🎉", "name": "Sommerfest" } }
+    { "id": "L7", "title": "Brösel stapft los", "character": "broesel", "available": true, "sticker": { "emoji": "🦕", "name": "Brösels Tasche" } },
+    { "id": "L8", "title": "Ritas Schlüssel", "character": "rita", "available": true, "sticker": { "emoji": "🔑", "name": "Ritas Schlüssel" } },
+    { "id": "L9", "title": "Alle an einem Dokument", "character": "ordi", "available": true, "sticker": { "emoji": "✍️", "name": "Team-Feder" } },
+    { "id": "L10", "title": "Chantal sucht ihre Nachricht", "character": "chantal", "available": true, "sticker": { "emoji": "💬", "name": "Plauderkanal" } },
+    { "id": "L11", "title": "Günther sagt „Mach ich!“", "character": "guenther", "available": true, "sticker": { "emoji": "✅", "name": "Erledigt-Haken" } },
+    { "id": "L12", "title": "Das Sommerfest", "character": "broesel", "available": true, "sticker": { "emoji": "🎉", "name": "Sommerfest" } }
   ]
 }
